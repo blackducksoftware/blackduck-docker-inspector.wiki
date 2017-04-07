@@ -27,7 +27,6 @@ You will create a different directory (in a different location, such as /tmp) al
     apt-get update
     apt-get install default-jre
     apt-get install vim
-    mkdir /opt/blackduck
     cd /opt/blackduck
     tar xvf hub-docker.tar
     rm hub-docker.tar
