@@ -1,3 +1,5 @@
+The following are some procedures hub-docker developers can use to build and test hub-docker. (These need to be improved.)
+
 ## To Build hub-docker
 
     cd <hub-docker>
