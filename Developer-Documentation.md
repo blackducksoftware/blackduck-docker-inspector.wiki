@@ -14,15 +14,13 @@
     cd ..
     tar cvf hub-docker-run.tar hub-docker-run
 ### Create the hub-docker Docker image
-    docker run --name ubuntu-hub-docker -it ubuntu bash
+    docker run --name ubuntu-hub-docker -it -d ubuntu bash
+    docker cp hub-docker-run.tar ubuntu-hub-docker:/opt/blackduck
+    docker attach ubuntu-hub-docker
     apt-get update
     apt-get install default-jre
     apt-get install vim
     mkdir /opt/blackduck
-    Control-P Control-Q
-    docker cp hub-docker-run.tar ubuntu-hub-docker:/opt/blackduck
-    docker cp <hub-docker>/src/main/resources
-    docker attach ubuntu-hub-docker
     cd /opt/blackduck
     tar xvf hub-docker-run.tar
     mv hub-docker-run hub-docker
@@ -30,7 +28,6 @@
     mkdir /tmp/hub-docker
     vi hub-docker-run/config/application.properties
       set working.directory=/tmp/hub-docker/working
-      set docker.tar=/tmp/hub-docker/<your image>.tar
     Control-P Control-Q
     docker commit ubuntu-hub-docker blackduck/ubuntu-hub-docker:v1
 
@@ -38,11 +35,11 @@
 
     docker run --name hub-docker1 -it -d blackduck/ubuntu-hub-docker:v2 bash
 
-## To Save Your Docker Image (the one you want to inspect) to a .tar file
+## Save Your Docker Image (the one you want to inspect) to a .tar file
 
     docker save --output <image name>.tar <image name>
 
 # To inspect your docker image tar file
 
-    docker cp myimage.tar hub-docker1:/tmp/hub-docker
-    docker exec hub-docker1 /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/hub-docker/myimage.tar
+    docker cp <image name>.tar hub-docker1:/tmp/hub-docker
+    docker exec hub-docker1 /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/hub-docker/<image name>.tar
