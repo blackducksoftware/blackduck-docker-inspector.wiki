@@ -29,8 +29,8 @@
     rm hub-docker-run.tar
     mkdir /tmp/hub-docker
     vi hub-docker-run/config/application.properties
-    set working.directory=/tmp/hub-docker/working
-    set docker.tar=/tmp/hub-docker/<your image>.tar
+      set working.directory=/tmp/hub-docker/working
+      set docker.tar=/tmp/hub-docker/<your image>.tar
     Control-P Control-Q
     docker commit ubuntu-hub-docker blackduck/ubuntu-hub-docker:v1
 
