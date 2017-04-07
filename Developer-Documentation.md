@@ -34,11 +34,11 @@ You will create a different directory (in a different location, such as /tmp) al
     vi hub-docker/config/application.properties
       set working.directory=/tmp/hub-docker/working
     Control-P Control-Q
-    docker commit ubuntu-hub-docker blackduck/ubuntu-hub-docker:v1
+    docker commit ubuntu-hub-docker blackduck/ubuntu-hub-docker:1.0
 
 ### Create the hub-docker Docker container
 
-    docker run --name hub-docker1 -it -d blackduck/ubuntu-hub-docker:v2 bash
+    docker run --name hub-docker1 -it -d blackduck/ubuntu-hub-docker:1.0 bash
 
 ## Save Your Docker Image (the one you want to inspect) to a .tar file
 
