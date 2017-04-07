@@ -21,7 +21,7 @@ You will create a different directory (in a different location, such as /tmp) al
     tar cvf hub-docker.tar hub-docker
 ### Create the hub-docker Docker image
     docker run --name ubuntu-hub-docker -it -d ubuntu bash
-    docker exec ubuntu-hub-docker mkdir //opt/blackduck
+    docker exec ubuntu-hub-docker mkdir /opt/blackduck
     docker cp hub-docker.tar ubuntu-hub-docker:/opt/blackduck
     docker attach ubuntu-hub-docker
     apt-get update
