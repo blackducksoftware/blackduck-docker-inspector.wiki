@@ -1,18 +1,18 @@
 ## To Build hub-docker
 
-* cd <hub-docker>
-* gradle clean produceFinalZip
+    cd <hub-docker>
+    gradle clean produceFinalZip
 
 ## Running hub-docker
 
 ### Create the hub-docker run directory
-* mkdir hub-docker-run
-* cd hub-docker-run
-* unzip <hub-docker>/build/distributions/hub-docker-<version>.zip
-* vi config/application.properties (set property values for your Hub server details, etc.)
-* cp ~/git/hub-docker/src/main/resources/scan-docker-image-tar.sh .
-* cd ..
-* tar cvf hub-docker-run.tar hub-docker-run
+    mkdir hub-docker-run
+    cd hub-docker-run
+    unzip <hub-docker>/build/distributions/hub-docker-<version>.zip
+    vi config/application.properties (set property values for your Hub server details, etc.)
+    cp ~/git/hub-docker/src/main/resources/scan-docker-image-tar.sh .
+    cd ..
+    tar cvf hub-docker-run.tar hub-docker-run
 ### Create the hub-docker Docker image
 * docker run --name ubuntu-hub-docker -it ubuntu bash
 * apt-get update
