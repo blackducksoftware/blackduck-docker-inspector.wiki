@@ -12,27 +12,26 @@ You will create a different directory (in a different location, such as /tmp) al
 ## Running hub-docker
 
 ### Create the hub-docker run directory
-    mkdir hub-docker-run
-    cd hub-docker-run
+    mkdir hub-docker
+    cd hub-docker
     unzip <hub-docker-src>/build/distributions/hub-docker-<version>.zip
     vi config/application.properties (set property values for your Hub server)
     cp <hub-docker-src>/hub-docker/src/main/resources/scan-docker-image-tar.sh .
     cd ..
-    tar cvf hub-docker-run.tar hub-docker-run
+    tar cvf hub-docker.tar hub-docker
 ### Create the hub-docker Docker image
     docker run --name ubuntu-hub-docker -it -d ubuntu bash
-    docker cp hub-docker-run.tar ubuntu-hub-docker:/opt/blackduck
+    docker cp hub-docker.tar ubuntu-hub-docker:/opt/blackduck
     docker attach ubuntu-hub-docker
     apt-get update
     apt-get install default-jre
     apt-get install vim
     mkdir /opt/blackduck
     cd /opt/blackduck
-    tar xvf hub-docker-run.tar
-    mv hub-docker-run hub-docker
-    rm hub-docker-run.tar
+    tar xvf hub-docker.tar
+    rm hub-docker.tar
     mkdir /tmp/hub-docker
-    vi hub-docker-run/config/application.properties
+    vi hub-docker/config/application.properties
       set working.directory=/tmp/hub-docker/working
     Control-P Control-Q
     docker commit ubuntu-hub-docker blackduck/ubuntu-hub-docker:v1
