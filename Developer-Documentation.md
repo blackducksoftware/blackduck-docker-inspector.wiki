@@ -1,8 +1,8 @@
 The following are some procedures hub-docker developers can use to build and test hub-docker. (These need to be improved.)
 
-<hub-docker-src> represents the hub-docker source directory (created when you clone the project from git-hub).
+`<hub-docker-src>` refers to the hub-docker source directory (created when you clone the project from git-hub). The name of this directory is hub-docker.
 
-<hub-docker> represents a directory you will create, in which you will build the runtime environment (that you will then copy to the Docker image in which hub-docker will run).
+You will create a different directory (in a different location, such as /tmp) also named hub-docker in which you will build the runtime environment (that you will then add to the Docker image that you will use to run hub-docker).
 
 ## To Build hub-docker
 
