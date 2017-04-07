@@ -1,8 +1,12 @@
 The following are some procedures hub-docker developers can use to build and test hub-docker. (These need to be improved.)
 
+<hub-docker-src> represents the hub-docker source directory (created when you clone the project from git-hub).
+
+<hub-docker> represents a directory you will create, in which you will build the runtime environment (that you will then copy to the Docker image in which hub-docker will run).
+
 ## To Build hub-docker
 
-    cd <hub-docker>
+    cd <hub-docker-src>
     gradle clean produceFinalZip
 
 ## Running hub-docker
@@ -10,7 +14,7 @@ The following are some procedures hub-docker developers can use to build and tes
 ### Create the hub-docker run directory
     mkdir hub-docker-run
     cd hub-docker-run
-    unzip <hub-docker>/build/distributions/hub-docker-<version>.zip
+    unzip <hub-docker-src>/build/distributions/hub-docker-<version>.zip
     vi config/application.properties (set property values for your Hub server details, etc.)
     cp ~/git/hub-docker/src/main/resources/scan-docker-image-tar.sh .
     cd ..
