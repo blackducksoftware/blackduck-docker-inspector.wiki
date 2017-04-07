@@ -16,7 +16,7 @@ You will create a different directory (in a different location, such as /tmp) al
     cd hub-docker-run
     unzip <hub-docker-src>/build/distributions/hub-docker-<version>.zip
     vi config/application.properties (set property values for your Hub server)
-    cp ~/git/hub-docker/src/main/resources/scan-docker-image-tar.sh .
+    cp <hub-docker-src>/hub-docker/src/main/resources/scan-docker-image-tar.sh .
     cd ..
     tar cvf hub-docker-run.tar hub-docker-run
 ### Create the hub-docker Docker image
