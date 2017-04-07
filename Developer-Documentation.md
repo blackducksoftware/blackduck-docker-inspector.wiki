@@ -38,7 +38,7 @@ You will create a different directory (in a different location, such as /tmp) al
 
 ### Create the hub-docker Docker container
 
-    docker run --name hub-docker1 -it -d blackduck/ubuntu-hub-docker:1.0 bash
+    docker run --name hub-docker -it -d blackduck/ubuntu-hub-docker:1.0 bash
 
 ## Save Your Docker Image (the one you want to inspect) to a .tar file
 
@@ -46,5 +46,5 @@ You will create a different directory (in a different location, such as /tmp) al
 
 # To inspect your docker image tar file
 
-    docker cp <image name>.tar hub-docker1:/tmp/hub-docker
-    docker exec hub-docker1 /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/hub-docker/<image name>.tar
+    docker cp <image name>.tar hub-docker:/tmp/hub-docker
+    docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/hub-docker/<image name>.tar
