@@ -1,4 +1,4 @@
-The following are some procedures hub-docker developers can use to build and test hub-docker. (These need to be improved, and much of this may be automated.)
+The following steps represent a way hub-docker developers can build and test hub-docker. (Much of this will be automated before hub-docker is released.)
 
 `<hub-docker-src>` refers to the hub-docker source directory (created when you clone the project from git-hub). The name of this directory is hub-docker.
 
