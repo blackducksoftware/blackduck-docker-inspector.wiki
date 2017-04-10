@@ -10,4 +10,4 @@ In either scenario, hub-docker utilizes standard Linux package managers (apt, dp
 
 # Developer Documentation
 
-[Developer Documentation|https://github.com/blackducksoftware/hub-docker/wiki/Developer-Documentation]
+[Developer Documentation](https://github.com/blackducksoftware/hub-docker/wiki/Developer-Documentation)
