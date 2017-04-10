@@ -7,3 +7,7 @@ To scan a Docker image with hub-docker you either:
 * Copy your saved Docker image (a .tar file) to a hub-docker container, and execute hub-docker with a command that instructs it to inspect the Docker image you’ve copied to it.
 
 In either scenario, hub-docker utilizes standard Linux package managers (apt, dpkg, rpm, yum) to discover the installed open source packages, and create a Black Duck Hub project consisting of those packages as components.
+
+# Developer Documentation
+
+[Developer Documentation|https://github.com/blackducksoftware/hub-docker/wiki/Developer-Documentation]
