@@ -9,17 +9,23 @@ You will create a different directory (in a different location, such as /tmp) al
     cd <hub-docker-src>
     gradle clean buildDockerImage
 
+## Save Your Docker Image (the one you want to inspect) to a .tar file
+
+    docker save --output <image name>.tar <image name>
+
 ## Running hub-docker
 
 ### Create the hub-docker Docker container
 
     docker run --name hub-docker -it -d blackduck/hub-docker:1.0 bash
 
-## Save Your Docker Image (the one you want to inspect) to a .tar file
+### Configure hub-docker
 
-    docker save --output <image name>.tar <image name>
+    docker cp hub-docker:/opt/blackduck/hub-docker/config/application.properties .
+    vi application.properties # Set hub connection details
+    docker cp application.properties hub-docker:/opt/blackduck/hub-docker/config
 
-# To inspect your docker image tar file
+### Inspect your docker image tar file
 
     docker cp <image name>.tar hub-docker:/tmp
     docker attach hub-docker
