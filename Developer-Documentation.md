@@ -4,14 +4,14 @@ The following steps represent a way hub-docker developers can build and test hub
 
 You will create a different directory (in a different location, such as /tmp) also named hub-docker in which you will build the runtime environment (that you will then add to the Docker image that you will use to run hub-docker).
 
+## Save Your Docker Image (the one you want to inspect) to a .tar file
+
+    docker save --output <image name>.tar <image name>
+
 ## To Build the hub-docker Docker Image
 
     cd <hub-docker-src>
     gradle clean buildDockerImage
-
-## Save Your Docker Image (the one you want to inspect) to a .tar file
-
-    docker save --output <image name>.tar <image name>
 
 ## Running hub-docker
 
