@@ -10,6 +10,8 @@ You will create a different directory (in a different location, such as /tmp) al
 
 ## To Build the hub-docker Docker Image
 
+The following builds the docker image, but does not push it to any remote repository.
+
     cd <hub-docker-src>
     gradle clean buildDockerImage
 
