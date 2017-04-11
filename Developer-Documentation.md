@@ -28,7 +28,4 @@ You will create a different directory (in a different location, such as /tmp) al
 ### Inspect your docker image tar file
 
     docker cp <image name>.tar hub-docker:/tmp
-    docker attach hub-docker
-    vi /opt/blackduck/hub-common/config/application.properties
-    Control-P, Control-Q
     docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/<image name>.tar
