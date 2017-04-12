@@ -27,10 +27,6 @@ CentOS:
 
     docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sockblackduck/hub-docker/centos:1.0 bash
 
-Alpine:
-
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sockblackduck/hub-docker/alpine:1.0 bash
-
 If are inspecting only saved docker images (.tar files), you do not need the "-v /var/run/docker.sock:/var/run/docker.sock" option.
 
 ### Configure hub-docker
