@@ -21,11 +21,11 @@ The following builds the docker images, but does not push them to any remote rep
 
 Ubuntu:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sockblackduck/hub-docker/ubuntu:1.0 bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/ubuntu:1.0 bash
 
 CentOS:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sockblackduck/hub-docker/centos:1.0 bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/centos:1.0 bash
 
 If are inspecting only saved docker images (.tar files), you do not need the "-v /var/run/docker.sock:/var/run/docker.sock" option.
 
