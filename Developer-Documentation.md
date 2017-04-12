@@ -19,7 +19,9 @@ The following builds the docker images, but does not push them to any remote rep
 
 ### Create the hub-docker Docker container
 
-    docker run --name hub-docker -it -d blackduck/hub-docker:1.0 bash
+For example, to create a CentOS container:
+
+    docker run --name hub-docker -it -d blackduck/hub-docker/centos:1.0 bash
 
 ### Configure hub-docker
 
