@@ -21,7 +21,7 @@ The following builds the docker images, but does not push them to any remote rep
 
 Ubuntu:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/ubuntu:1.0 bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/ubuntu_16_04:1.0 bash
 
 CentOS:
 
