@@ -19,15 +19,25 @@ The following builds the docker images, but does not push them to any remote rep
 
 ### Create the hub-docker Docker container
 
+#### For testing (to pull images from host machine)
+
 Ubuntu:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/ubuntu_16_04:1.0 bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/ubuntu_16_04:1.0 /bin/bash
 
 CentOS:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/centos:1.0 bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/centos:1.0 /bin/bash
 
-If are inspecting only saved docker images (.tar files), you do not need the "-v /var/run/docker.sock:/var/run/docker.sock" option.
+#### For production (to pull images from host Docker Hub)
+
+Ubuntu:
+
+    docker run --name hub-docker -it -d --privileged blackduck/hub-docker/ubuntu_16_04:1.0 /bin/bash
+
+CentOS:
+
+    docker run --name hub-docker -it -d --privileged blackduck/hub-docker/centos:1.0 /bin/bash
 
 ### Configure hub-docker
 
