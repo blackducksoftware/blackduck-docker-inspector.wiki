@@ -23,21 +23,21 @@ The following builds the docker images, but does not push them to any remote rep
 
 Ubuntu:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/ubuntu_16_04:1.0 /bin/bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-ubuntu:1.0 /bin/bash
 
 CentOS:
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock blackduck/hub-docker/centos:1.0 /bin/bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-centos:1.0 /bin/bash
 
 #### For production (to pull images from host Docker Hub)
 
 Ubuntu:
 
-    docker run --name hub-docker -it -d --privileged blackduck/hub-docker/ubuntu_16_04:1.0 /bin/bash
+    docker run --name hub-docker -it -d --privileged hub-docker-ubuntu:1.0 /bin/bash
 
 CentOS:
 
-    docker run --name hub-docker -it -d --privileged blackduck/hub-docker/centos:1.0 /bin/bash
+    docker run --name hub-docker -it -d --privileged hub-docker-centos:1.0 /bin/bash
 
 ### Configure hub-docker
 
