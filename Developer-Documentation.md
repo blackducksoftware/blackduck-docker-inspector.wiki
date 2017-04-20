@@ -19,7 +19,7 @@ The following builds the docker images, but does not push them to any remote rep
 
 ### Create the hub-docker Docker container
 
-#### For testing (to pull images from host machine)
+#### For testing (to use images from host machine)
 
 Ubuntu:
 
