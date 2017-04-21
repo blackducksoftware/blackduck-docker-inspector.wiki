@@ -6,9 +6,11 @@ You will create a different directory (in a different location, such as /tmp) al
 
 ## Save Your Docker Image (the one you want to inspect) to a .tar file
 
+You don't need to do this if you are going to inspect an image that hub-docker can pull from a repository.
+
     docker save --output <image name>.tar <image name>
 
-## To Build the hub-docker Docker Image
+## To Build the hub-docker Docker Images
 
 The following builds the docker images, but does not push them to any remote repository.
 
@@ -45,7 +47,11 @@ CentOS:
     vi application.properties # Set hub connection details
     docker cp application.properties hub-docker:/opt/blackduck/hub-docker/config
 
-### Inspect your docker image tar file
+### Inspect a docker image tar file
 
     docker cp <image name>.tar hub-docker:/tmp
     docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/<image name>.tar
+
+### To inspect a docker image pulled from a repository
+
+    docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-from-repo.sh <docker image name> [<docker image version>]
