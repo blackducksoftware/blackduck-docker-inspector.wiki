@@ -1,8 +1,6 @@
-The following steps represent a way hub-docker developers can build and test hub-docker. (Much of this will be automated before hub-docker is released.)
+The following steps represent a way hub-docker developers can build and test hub-docker.
 
 `<hub-docker-src>` refers to the hub-docker source directory (created when you clone the project from git-hub). The name of this directory is hub-docker.
-
-You will create a different directory (in a different location, such as /tmp) also named hub-docker in which you will build the runtime environment (that you will then add to the Docker image that you will use to run hub-docker).
 
 ## Save Your Docker Image (the one you want to inspect) to a .tar file
 
@@ -49,8 +47,8 @@ CentOS:
 
 ### Inspect a docker image tar file
 
-    docker cp <image name>.tar hub-docker:/tmp
-    docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /tmp/<image name>.tar
+    docker cp <image name>.tar hub-docker:/opt/blackduck/hub-docker/working
+    docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /opt/blackduck/hub-docker/working/<image name>.tar
 
 ### To inspect a docker image pulled from a repository
 
