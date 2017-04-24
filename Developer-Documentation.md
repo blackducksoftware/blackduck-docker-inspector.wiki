@@ -19,7 +19,7 @@ The following builds the docker images, but does not push them to any remote rep
 
 ### Create the hub-docker Docker container
 
-#### For testing (to use images from host machine)
+#### For testing (to use hub-docker images from host machine)
 
 Ubuntu:
 
@@ -29,7 +29,7 @@ CentOS:
 
     docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-centos:1.0 /bin/bash
 
-#### For production (to pull images from host Docker Hub)
+#### For production (to pull hub-docker images from host Docker Hub)
 
 Ubuntu:
 
