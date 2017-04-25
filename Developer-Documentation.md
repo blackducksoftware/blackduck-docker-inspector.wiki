@@ -19,7 +19,7 @@ The following builds the docker images, but does not push them to any remote rep
 
 ### Create the master hub-docker Docker container
 
-Currently only the ubuntu image is created with docker installed, so is the only image that can be used as the master image in a production environment.
+Only the ubuntu image is built with docker installed, so is the only image that can be used for the master container in a production environment.
 
 #### For testing (to use hub-docker images from host machine)
 
