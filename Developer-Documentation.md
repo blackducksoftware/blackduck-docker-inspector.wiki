@@ -47,8 +47,8 @@ CentOS:
 
 ### Inspect a docker image tar file
 
-    docker cp <image name>.tar hub-docker:/opt/blackduck/hub-docker/working
-    docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /opt/blackduck/hub-docker/working/<image name>.tar
+    docker cp <image name>.tar hub-docker:/opt/blackduck/hub-docker/target
+    docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-tar.sh /opt/blackduck/hub-docker/target/<image name>.tar
 
 ### To inspect a docker image pulled from a repository
 
