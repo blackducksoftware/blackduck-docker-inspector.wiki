@@ -51,3 +51,9 @@ In some cases, hub-docker cannot detect which linux distro the target image is b
     --linux.distro=<linux distro name>
 
 where <linux distro name> is one of the following: alpine, centos, debian, fedora, ubuntu, redhat 
+
+### Logging
+
+To adjust the logging level, adjust the line similar to the following in application.properties:
+
+    logging.level.com.blackducksoftware=INFO
