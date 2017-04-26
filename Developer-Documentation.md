@@ -43,3 +43,11 @@ Only the ubuntu image is built with docker installed, so is the only image that 
 ### To inspect a docker image pulled from a repository
 
     docker exec hub-docker /opt/blackduck/hub-docker/scan-docker-image-from-repo.sh <docker image name> [<docker image version>]
+
+### To Specify the Linux Distro
+
+In some cases, hub-docker cannot detect which linux distro the target image is built on. In those cases, it will log an error to that effect. When this happens, specify the linux distro by adding the following option at the end of the command line (to either scan-docker-image-from-repo.sh or scan-docker-image-tar.sh):
+
+    --linux.distro=<linux distro name>
+
+where <linux distro name> is one of the following: alpine, centos, debian, fedora, ubuntu, redhat 
