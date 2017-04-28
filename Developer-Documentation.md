@@ -23,11 +23,11 @@ Only the ubuntu image is built with docker installed, so is the only image that 
 
 #### For testing (to use hub-docker images from host machine)
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-ubuntu:1.0 /bin/bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-ubuntu:0.0.1 /bin/bash
 
 #### For production (to pull hub-docker images from host Docker Hub)
 
-    docker run --name hub-docker -it -d --privileged hub-docker-ubuntu:1.0 /bin/bash
+    docker run --name hub-docker -it -d --privileged hub-docker-ubuntu:0.0.1 /bin/bash
 
 ### Configure hub-docker
 
