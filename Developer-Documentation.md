@@ -19,15 +19,15 @@ The following builds the docker images, but does not push them to any remote rep
 
 ### Create the master hub-docker Docker container
 
-Only the ubuntu image is built with docker installed, so is the only image that can be used for the master container in a production environment.
+Only the ubuntu image (named hub-inspector) is built with docker installed, so is the only image that can be used to inspect any docker image.
 
 #### For testing (to use hub-docker images from host machine)
 
-    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-ubuntu:0.0.1 /bin/bash
+    docker run --name hub-docker -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker:0.0.1 /bin/bash
 
 #### For production (to pull hub-docker images from host Docker Hub)
 
-    docker run --name hub-docker -it -d --privileged hub-docker-ubuntu:0.0.1 /bin/bash
+    docker run --name hub-docker -it -d --privileged hub-docker:0.0.1 /bin/bash
 
 ### Configure hub-docker
 
