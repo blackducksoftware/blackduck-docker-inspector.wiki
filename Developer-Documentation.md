@@ -23,11 +23,11 @@ Only the ubuntu image (named hub-docker-inspector) is built with docker installe
 
 #### For testing (to use hub-docker-inspector images from host machine)
 
-    docker run --name hub-docker-inspector -it -d -v /var/run/docker.sock:/var/run/docker.sock hub-docker-inspector:0.0.1 /bin/bash
+    docker run --name hub-docker-inspector -it -d -v /var/run/docker.sock:/var/run/docker.sock blackducksoftware/hub-docker-inspector:0.0.1 /bin/bash
 
 #### For production (to pull hub-docker-inspector images from host Docker Hub)
 
-    docker run --name hub-docker-inspector -it -d --privileged hub-docker-inspector:0.0.1 /bin/bash
+    docker run --name hub-docker-inspector -it -d --privileged blackducksoftware/hub-docker-inspector:0.0.1 /bin/bash
 
 ### Configure hub-docker-inspector
 
