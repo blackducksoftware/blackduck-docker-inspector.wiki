@@ -60,7 +60,7 @@ For example, to set the logging level to debug, you could use a command similar 
 
     docker exec hub-inspector /opt/blackduck/hub-inspector/inspect-docker-image-from-repo.sh ubuntu:latest --logging.level.com.blackducksoftware=DEBUG
 
-### Running the .jar Directly
+### To Execute the .jar Directly
 
 To run the .jar file directly (without using either shell script), set all required options via the command line. For example:
 
