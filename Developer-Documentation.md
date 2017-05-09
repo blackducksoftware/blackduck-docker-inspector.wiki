@@ -42,7 +42,7 @@ Only the ubuntu image (named hub-inspector) is built with docker installed, so i
 
 ### To inspect a docker image pulled from a repository
 
-    docker exec hub-inspector /opt/blackduck/hub-inspector/inspect-docker-image-from-repo.sh <docker image name> [<docker image version>]
+    docker exec hub-inspector /opt/blackduck/hub-inspector/inspect-docker-image-from-repo.sh <docker image name>[:<docker image version>]
 
 ### To Specify the Linux Distro
 
