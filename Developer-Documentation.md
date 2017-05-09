@@ -44,7 +44,7 @@ Only the ubuntu image (named hub-inspector) is built with docker installed, so i
 
     docker exec hub-inspector /opt/blackduck/hub-inspector/inspect-docker-image-from-repo.sh <docker image name>[:<docker image version>]
 
-### Logging
+### To Adjust the Logging Level
 
 To adjust the logging level, adjust the line similar to the following in application.properties:
 
