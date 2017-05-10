@@ -8,6 +8,10 @@ You don't need to do this if you are going to inspect an image that hub-docker-i
 
 ## Running hub-docker-inspector
 
+### Log into Docker Hub
+
+    docker login
+
 ### Create the master hub-docker-inspector Docker container
 
     docker run --name hub-docker-inspector -it -d --privileged blackducksoftware/hub-docker-inspector:0.0.1 /bin/bash
