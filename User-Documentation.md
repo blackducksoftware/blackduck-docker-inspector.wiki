@@ -10,6 +10,8 @@ You don't need to do this if you are going to inspect an image that hub-docker-i
 
 ### Log into Docker Hub
 
+The hub-docker-inspector Docker images currently reside in private repositories, so you will need to log into Docker Hub using a user account that can access those repositories:
+
     docker login
 
 ### Create the master hub-docker-inspector Docker container
