@@ -4,7 +4,7 @@
 
 To run Hub Docker Inspector you need:
 1. A linux machine running Docker.
-1. hub-docker-<version>-script.zip, unzipped.
+1. hub-docker-`<version>`-script.zip, unzipped.
 
 ## [Optional] Save Your Docker Image (the one you want to inspect) to a .tar file
 
