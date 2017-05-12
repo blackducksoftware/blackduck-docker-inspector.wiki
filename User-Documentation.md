@@ -1,34 +1,31 @@
 # Running Hub Docker Inspector
 
+## What you need
+
+To run Hub Docker Inspector you need:
+1. A linux machine running Docker.
+1. hub-docker-<version>-script.zip, unzipped.
+
 ## [Optional] Save Your Docker Image (the one you want to inspect) to a .tar file
 
 You don't need to do this if you are going to inspect an image that hub-docker-inspector can pull from a repository.
 
     docker save --output <image name>.tar <image name>
 
-## Running hub-docker-inspector
+## Configure hub-docker-inspector
 
-### Log into Docker Hub
+    vi application.properties # Set Hub and (if needed) Docker Hub connection/login details
 
-The hub-docker-inspector Docker images currently reside in private repositories, so you will need to log into Docker Hub using a user account that can access those repositories:
+## To Inspect a Docker image that you've saved to a .tar file
 
-    docker login
+    ./hub-docker-inspector.sh <saved image>.tar
 
-### Create the master hub-docker-inspector Docker container
+## To inspect a docker image that resides in a repository
 
-    docker run --name hub-docker-inspector -it -d --privileged blackducksoftware/hub-docker-inspector:0.0.1 /bin/bash
+    ./hub-docker-inspector.sh <docker image name>[:<docker image version>]
 
-### Configure hub-docker-inspector
+### Examples:
 
-    docker cp hub-docker-inspector:/opt/blackduck/hub-docker-inspector/config/application.properties .
-    vi application.properties # Set Hub and Docker Hub connection/login details
-    docker cp application.properties hub-docker-inspector:/opt/blackduck/hub-docker-inspector/config
-
-### To Inspect a docker image tar file
-
-    docker cp <image name>.tar hub-docker-inspector:/opt/blackduck/hub-docker-inspector/target
-    docker exec hub-docker-inspector /opt/blackduck/hub-docker-inspector/inspect-docker-image-tar.sh /opt/blackduck/hub-docker-inspector/target/<image name>.tar
-
-### To inspect a docker image that resides in a repository
-
-    docker exec hub-docker-inspector /opt/blackduck/hub-docker-inspector/inspect-docker-image-from-repo.sh <docker image name>[:<docker image version>]
+    ./hub-docker-inspector.sh ubuntu
+    ./hub-docker-inspector.sh ubuntu:16.04
+    ./hub-docker-inspector.sh mysavedubuntuimage.tar
