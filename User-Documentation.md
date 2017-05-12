@@ -20,7 +20,7 @@ You don't need to do this if you are going to inspect an image that hub-docker-i
 
     ./hub-docker-inspector.sh <saved image>.tar
 
-## To inspect a docker image that resides in a repository
+## To inspect a docker image that Hub Docker Inspector can pull from a repository
 
     ./hub-docker-inspector.sh <docker image name>[:<docker image version>]
 
