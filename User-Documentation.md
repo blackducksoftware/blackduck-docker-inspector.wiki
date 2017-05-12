@@ -14,11 +14,11 @@ You don't need to do this if you are going to inspect an image that Hub Docker I
 
 ## Configure Hub Docker Inspector
 
-    vi application.properties # Set Hub and (if needed) Docker Hub connection/login details
+To configure Hub Docker Inspector, edit the application.properties file. You will need to configure your Hub URL, username, and password. If you want Hub Docker Inspector to pull the target image from a private repository, or from a registry other than Docker Hub, you will also need to configure the registry connection details.
 
 ## To Inspect a Docker image that you've saved to a .tar file
 
-    ./hub-docker-inspector.sh <saved image>.tar
+    ./hub-docker-inspector.sh <saved image tar filename; must end in .tar>
 
 ## To inspect a docker image that Hub Docker Inspector can pull from a repository
 
