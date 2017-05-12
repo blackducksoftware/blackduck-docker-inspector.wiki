@@ -1,11 +1,7 @@
-Hub-docker is a docker-ized utility that automates the process of using the Black Duck Hub to discover security, license, and operational risks associated with Docker images.
+Hub Docker Inspector is a dockerized utility that automates the process of using the Black Duck Hub to discover security, license, and operational risks associated with Docker images. It discovers components using the target Docker image's package manager, therefore the results are limited to those components (packages) of which the package manager is aware. Hub Docker Inspector does this without running the image, so it is safe to run on un-trusted images.
 
-To scan a Docker image with hub-docker you either:
-* Execute the hub-docker Docker image with a command that instructs hub-docker to pull your docker image from a Docker repository and inspect it, or:
-* Copy your saved Docker image (a .tar file) to a hub-docker container, and execute hub-docker with a command that instructs it to inspect the Docker image you’ve copied to it.
+Hub Docker Inspector can pull the target image (the Docker image you want to inspect) from a Docker registry such as Docker Hub. Alternatively, you can save one or more images to a tar file (using the docker save command) and run Hub Docker Inspector on that tar file.
 
-In either scenario, hub-docker utilizes standard Linux package managers (apt, dpkg, rpm, yum) to discover the installed open source packages, and create a Black Duck Hub project consisting of those packages as components.
+In either scenario, Hub Docker Inspector utilizes the appropriate standard Linux package manager (apt, dpkg, rpm, yum) to discover the installed open source packages, and create a Black Duck Hub project with a Bill of Materials consisting of those packages as components.
 
-hub-docker can inspect Docker images that support dpkg, rpm, or apk.
-
-For stripped-down Linux systems (e.g. busybox), hub-docker might not be able to determine the Linix distro of the image. In these cases you can provide the Linux distro value (alpine, centos, debian, fedora, ubuntu, redhat) via the `--linux.distro=<distro>` command line option.
+Hub Docker Inspector can inspect Docker images that support dpkg, rpm, or apk.
