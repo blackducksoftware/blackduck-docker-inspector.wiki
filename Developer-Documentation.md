@@ -1,19 +1,13 @@
-The following steps represent a way hub-docker-inspector developers can build and test hub-docker-inspector.
+This page describes operations which may be useful to hub-docker-inspector developers. Be sure to read the [User Documentation](https://github.com/blackducksoftware/hub-docker/wiki/User-Documentation) first.
 
 `<hub-docker-inspector-src>` refers to the hub-docker-inspector source directory (created when you clone the project from git-hub). The name of this directory is hub-docker.
-
-## Save Your Docker Image (the one you want to inspect) to a .tar file
-
-You don't need to do this if you are going to inspect an image that hub-docker-inspector can pull from a repository.
-
-    docker save --output <image name>.tar <image name>
 
 ## To Build the hub-docker-inspector Docker Images
 
 The following builds the docker images, but does not push them to any remote repository.
 
     cd <hub-docker-inspector-src>
-    gradle clean buildDockerImages
+    gradle clean all
 
 ## Running hub-docker-inspector
 
