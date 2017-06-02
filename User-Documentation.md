@@ -8,9 +8,10 @@ To run Hub Docker Inspector you need:
 
 ## [Optional] Save Your Docker Image (the one you want to inspect) to a .tar file
 
-You don't need to do this if you are going to inspect an image that Hub Docker Inspector can pull from a repository.
+You don't need to do this if you are going to inspect an image that Hub Docker Inspector can pull from a repository. You specify the image either by name or by name:tag (but NOT by image ID):
 
     docker save --output <image name>.tar <image name>
+    docker save --output <image name>.tar <image name>:<tag name>
 
 ## Configure Hub Docker Inspector
 
