@@ -6,6 +6,13 @@ To run Hub Docker Inspector you need:
 1. A linux machine running Docker.
 1. `hub-docker-<version>-script.zip`, unzipped.
 
+## Migrating to a new version
+
+If you are upgrading from one version of Hub Docker Inspector to a newer version, be sure to stop and remove the old hub-docker-inspector container on your machine:
+
+    docker stop hub-docker-inspector
+    docker rm hub-docker-inspector
+
 ## [Optional] Save Your Docker Image (the one you want to inspect) to a .tar file
 
 You don't need to do this if you are going to inspect an image that Hub Docker Inspector can pull from a repository.
