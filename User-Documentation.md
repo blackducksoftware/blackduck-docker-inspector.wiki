@@ -8,7 +8,7 @@ To run Hub Docker Inspector you need:
 
 ## Migrating to a new version
 
-If you are upgrading from one version of Hub Docker Inspector to a newer version, be sure to stop and remove the old hub-docker-inspector container on your machine:
+If you are upgrading from one version of Hub Docker Inspector to a newer version, be sure to stop the old hub-docker-inspector container on your machine:
 
     docker stop hub-docker-inspector
 
