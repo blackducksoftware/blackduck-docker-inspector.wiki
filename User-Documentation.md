@@ -11,7 +11,6 @@ To run Hub Docker Inspector you need:
 If you are upgrading from one version of Hub Docker Inspector to a newer version, be sure to stop and remove the old hub-docker-inspector container on your machine:
 
     docker stop hub-docker-inspector
-    docker rm hub-docker-inspector
 
 ## [Optional] Save Your Docker Image (the one you want to inspect) to a .tar file
 
