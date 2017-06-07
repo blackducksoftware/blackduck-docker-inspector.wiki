@@ -43,4 +43,4 @@ To configure Hub Docker Inspector, edit the application.properties file. You wil
 
 Certain properties can be set via Environment Variable instead of command line argument or application.properties property. They are:
 
-    Environment Variable BD_HUB_PASSWORD can be set instead of property hub.password
+* Environment Variable BD_HUB_PASSWORD can be set instead of property hub.password
