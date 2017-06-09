@@ -27,19 +27,20 @@ To configure Hub Docker Inspector, edit the application.properties file. You wil
 
 ## To Inspect a Docker image that you've saved to a .tar file
 
-    ./hub-docker-inspector.sh <saved image tar filename; must end in .tar>
+    ./hub-docker-inspector.sh [options] <saved image tar filename; must end in .tar>
 
 ## To inspect a docker image that Hub Docker Inspector can pull from a repository
 
-    ./hub-docker-inspector.sh <docker image name>[:<docker image version>]
+    ./hub-docker-inspector.sh [options] <docker image name>[:<docker image version>]
 
 ### Examples:
 
     ./hub-docker-inspector.sh ubuntu
     ./hub-docker-inspector.sh ubuntu:16.04
     ./hub-docker-inspector.sh mysavedubuntuimage.tar
+    ./hub-docker-inspector.sh --hub.project.name="My Project" ubuntu
 
-## Passing Properties via the command line
+## Passing options / setting properties via the command line
 
 Any property that exists in application.properties can be passed in via the command line by prepending the property name with "--", and appending = followed by the value. These properties must be set before the image name/tarfile, which must be the last command line argument. For example, to set the property hub.url to via the command line:
     ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com ubuntu
