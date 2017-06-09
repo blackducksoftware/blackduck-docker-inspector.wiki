@@ -56,4 +56,4 @@ Certain properties can be set via Environment Variable instead of command line a
 * Environment Variable BD_HUB_PASSWORD can be set instead of property hub.password
 * Any or all of the values for hub.proxy.host, hub.proxy.port, hub.proxy.username, hub.proxy.password can be set via the SCAN_CLI_OPTS environment variable as follows:
 
-    export SCAN_CLI_OPTS="-Dhttp.proxyHost=<ProxyHostName> -Dhttp.proxyPort=<ProxyPort> -Dhttp.proxyUser=<Username> -Dhttp.proxyPassword=<Password>"
+    `export SCAN_CLI_OPTS="-Dhttp.proxyHost=<ProxyHostName> -Dhttp.proxyPort=<ProxyPort> -Dhttp.proxyUser=<Username> -Dhttp.proxyPassword=<Password>"`
