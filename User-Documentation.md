@@ -44,8 +44,8 @@ To configure Hub Docker Inspector, edit the application.properties file. You wil
 
 Any property that exists in application.properties can be passed in via the command line by prepending the property name with "--", and appending = followed by the value. These properties must be set before the image name/tarfile command line argument, which must be the last argument. 
 
-For example, to set the property hub.url to via the command line:
-    ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com ubuntu
+For example, to set the Hub project name via the command line:
+    ./hub-docker-inspector.sh --hub.project.name="My Project" ubuntu
 
 ## Properties than can be set via Environment Variables
 
