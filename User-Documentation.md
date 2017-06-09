@@ -47,6 +47,8 @@ Any property that exists in application.properties can be passed in via the comm
 For example, to set the Hub project name via the command line:
     ./hub-docker-inspector.sh --hub.project.name="My Project" ubuntu
 
+Properties set via the command line will override the same property values set via application.properties.
+
 ## Properties than can be set via Environment Variables
 
 Certain properties can be set via Environment Variable instead of command line argument or application.properties property. They are:
