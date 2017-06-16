@@ -1,6 +1,6 @@
 # Version 0.0.4
 Known issues:
-* The passwords provided to hub-docker-inspector are not encrypted. Do not use in a production environment where passwords must be kept secure.
+* The passwords provided to hub-docker-inspector are not encrypted in this version. Do not use in a production environment where passwords must be kept secure.
 * When you inspect an image again after changing hub project version, previous version's BOM is cleared.
 * Doesn't handle files/directories with spaces in the name.
 * Unable to inspect older versions of CentOS.
