@@ -1,6 +1,6 @@
 # Version 0.0.4
 Known issues:
-* The passwords provided to hub-docker-inspector are not encrypted in this version. Do not use in a production environment where passwords must be kept secure.
+* The passwords provided to hub-docker-inspector are not encrypted in this version. Do not use in a production environment where the provided passwords must be kept secure.
 * When you inspect an image again after changing hub project version, the previous version's BOM is cleared.
 * Doesn't handle files/directories with spaces in the name.
 * Fails to inspect older versions of CentOS with error message: RpmExecutor    : error: db5 error(-30969) from dbenv->open: BDB0091 DB_VERSION_MISMATCH: Database environment version mismatch.
