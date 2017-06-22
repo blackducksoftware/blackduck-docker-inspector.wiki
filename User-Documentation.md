@@ -41,9 +41,9 @@ You can supply the Hub user account password either via a command line argument 
     ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=myusername mysavedubuntuimage.tar
     ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=myusername --hub.project.name="My Project" --hub.project.version=v1 ubuntu
 
-## Passing options / setting properties via the command line
+## Passing options / setting properties
 
-Any property from the list below can be set via the command line by prepending the property name with "--", and appending = followed by the value. These properties must be set before the image name/tarfile command line argument, which must be the last argument. 
+Any property from the list below can be set either via the command line (by prepending the property name with "--", and appending = followed by the value), or by adding them to a text file named application.properties in the current directory. When set via the command line, these properties must be set before the image name/tarfile command line argument, which must be the last argument. 
 
 Available properties and their default values (lines starting with '#' are comments):
 
