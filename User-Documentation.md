@@ -48,35 +48,35 @@ Any property from the list below can be set via the command line by prepending t
 
 Available properties and their default values (lines starting with '#' are comments):
 
-# Hub connection details
-hub.timeout=120
-hub.password=
-
-# The properties in this section must be set if you must connect to the Hub through a proxy
-hub.proxy.host=
-hub.proxy.port=
-hub.proxy.username=
-hub.proxy.password=
-
-# Docker registry connection details
-docker.host=unix:///var/run/docker.sock
-docker.tls.verify=
-docker.cert.path=
-# docker.registry example : localhost:5000
-docker.registry=
-docker.registry.username=
-docker.registry.password=
-
-# Optional: If using an https Hub server, you can provide the Java keystore password to import the certificate
-key.store.pass=
-
-# Optional : The default project name will be the docker image name
-hub.project.name=
-# Optional : The default version name will be the docker image tag
-hub.project.version=
-
-# Set logging level to ERROR, WARN, INFO, DEBUG, or TRACE
-logging.level.com.blackducksoftware=INFO
+    # Hub connection details
+    hub.timeout=120
+    hub.password=
+    
+    # The properties in this section must be set if you must connect to the Hub through a proxy
+    hub.proxy.host=
+    hub.proxy.port=
+    hub.proxy.username=
+    hub.proxy.password=
+    
+    # Docker registry connection details
+    docker.host=unix:///var/run/docker.sock
+    docker.tls.verify=
+    docker.cert.path=
+    # docker.registry example : localhost:5000
+    docker.registry=
+    docker.registry.username=
+    docker.registry.password=
+    
+    # Optional: If using an https Hub server, you can provide the Java keystore password to import the certificate
+    key.store.pass=
+    
+    # Optional : The default project name will be the docker image name
+    hub.project.name=
+    # Optional : The default version name will be the docker image tag
+    hub.project.version=
+    
+    # Set logging level to ERROR, WARN, INFO, DEBUG, or TRACE
+    logging.level.com.blackducksoftware=INFO
 
 For example, to set the Hub project name via the command line:
 
