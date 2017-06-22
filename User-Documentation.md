@@ -48,6 +48,8 @@ Any property from the list below can be set via the command line by prepending t
 Available properties and their default values (lines starting with '#' are comments):
 
     # Hub connection details
+    hub.url=
+    hub.username=
     hub.timeout=120
     hub.password=
     
