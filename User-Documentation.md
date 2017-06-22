@@ -16,9 +16,8 @@ If you are upgrading from one version of Hub Docker Inspector to a newer version
 
 You don't need to do this if you are going to inspect an image that Hub Docker Inspector can pull from a repository.
 
-When saving the image, you must specify the image either by name or by name:tag (Hub Docker Inspector cannot process images saved by image ID):
+When saving the image, you must specify the image by name:tag (Hub Docker Inspector cannot process images saved by image ID):
 
-    docker save --output <image name>.tar <image name>
     docker save --output <image name>.tar <image name>:<tag name>
 
 ## Configure Your Hub Password
