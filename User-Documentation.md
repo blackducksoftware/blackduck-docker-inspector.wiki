@@ -4,7 +4,7 @@
 
 To run Hub Docker Inspector you need:
 1. A linux machine running Docker.
-1. `hub-docker-<version>-script.zip`, unzipped.
+1. The hub-docker-inspector.sh script, from [here](https://github.com/blackducksoftware/hub-docker-inspector/tree/gh-pages)
 
 ## Migrating to a new version
 
@@ -21,34 +21,66 @@ When saving the image, you must specify the image either by name or by name:tag 
     docker save --output <image name>.tar <image name>
     docker save --output <image name>.tar <image name>:<tag name>
 
-## Configure Hub Docker Inspector
+## Configure Your Hub Password
 
-To configure Hub Docker Inspector, edit the application.properties file. You will need to configure your Hub URL, username, and password. If you want Hub Docker Inspector to pull the target image from a private repository, or from a registry other than Docker Hub, you will also need to configure the registry connection details.
+Set the environment variable BD_HUB_PASSWORD to your Hub user account password:
+
+    export BD_HUB_PASSWORD=mypassword
 
 ## To Inspect a Docker image that you've saved to a .tar file
 
-    ./hub-docker-inspector.sh [options] <saved image tar filename; must end in .tar>
+    ./hub-docker-inspector.sh --hub.url=<hub url> --hub.username=<hub username> [options] <saved image tar filename; must end in .tar>
 
 ## To inspect a docker image that Hub Docker Inspector can pull from a repository
 
-    ./hub-docker-inspector.sh [options] <docker image name>[:<docker image version>]
+    ./hub-docker-inspector.sh --hub.url=<hub url> --hub.username=<hub username> [options] <docker image name>[:<docker image version>]
 
 ### Examples:
 
-    ./hub-docker-inspector.sh ubuntu
-    ./hub-docker-inspector.sh ubuntu:16.04
-    ./hub-docker-inspector.sh mysavedubuntuimage.tar
-    ./hub-docker-inspector.sh --hub.project.name="My Project" ubuntu
+    ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=myusername ubuntu
+    ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=myusername ubuntu:16.04
+    ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=myusername mysavedubuntuimage.tar
+    ./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=myusername --hub.project.name="My Project" --hub.project.version=v1 ubuntu
 
 ## Passing options / setting properties via the command line
 
-Any property that exists in application.properties can be passed in via the command line by prepending the property name with "--", and appending = followed by the value. These properties must be set before the image name/tarfile command line argument, which must be the last argument. 
+Any property from the list below can be set via the command line by prepending the property name with "--", and appending = followed by the value. These properties must be set before the image name/tarfile command line argument, which must be the last argument. 
+
+Available properties and their default values (lines starting with '#' are comments):
+
+# Hub connection details
+hub.timeout=120
+hub.password=
+
+# The properties in this section must be set if you must connect to the Hub through a proxy
+hub.proxy.host=
+hub.proxy.port=
+hub.proxy.username=
+hub.proxy.password=
+
+# Docker registry connection details
+docker.host=unix:///var/run/docker.sock
+docker.tls.verify=
+docker.cert.path=
+# docker.registry example : localhost:5000
+docker.registry=
+docker.registry.username=
+docker.registry.password=
+
+# Optional: If using an https Hub server, you can provide the Java keystore password to import the certificate
+key.store.pass=
+
+# Optional : The default project name will be the docker image name
+hub.project.name=
+# Optional : The default version name will be the docker image tag
+hub.project.version=
+
+# Set logging level to ERROR, WARN, INFO, DEBUG, or TRACE
+logging.level.com.blackducksoftware=INFO
 
 For example, to set the Hub project name via the command line:
 
     ./hub-docker-inspector.sh --hub.project.name="My Project" ubuntu
-
-Properties set via the command line will override the same property values set via application.properties.
 
 ## Properties than can be set via Environment Variables
 
