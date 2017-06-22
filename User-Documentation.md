@@ -20,9 +20,9 @@ When saving the image, you must specify the image by name:tag (Hub Docker Inspec
 
     docker save --output <image name>.tar <image name>:<tag name>
 
-## Configure Your Hub Password
+## [Optional] Configure Your Hub Password
 
-Set the environment variable BD_HUB_PASSWORD to your Hub user account password:
+You can supply the Hub user account password either via a command line argument (`--hub.password=mypassword`), or by setting the environment variable BD_HUB_PASSWORD:
 
     export BD_HUB_PASSWORD=mypassword
 
