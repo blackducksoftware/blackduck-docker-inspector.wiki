@@ -1,5 +1,3 @@
-# Pre-Release Note for Hub Docker Inspector 6.0.0
-
 Docker Inspector 6.0.0 will introduce a new mode of execution: REST client mode. In it's original/default “command exec” mode, Docker Inspector executes a Docker Inspector command inside an image inspector container using the equivalent of a “docker exec” command. In the new (optional) REST client mode, instead of the exec, Docker Inspector makes a RESTful web service call to the image inspector container. Eventually, the original command exec mode will be phased out, replaced completely by REST client mode.
 
 The advantages of the REST client mode: It will (when we are able to phase out the original command exec mode) enable significant downsizing and simplification of the Docker Inspector code, which should result in lower maintenance costs, and more rapid feature development and bug fixes.
