@@ -9,12 +9,12 @@ To the user, the noticeable differences in REST client mode are:
 * The ports it uses are configurable, so in the case where the user wants to override the defaults, up to 3 additional properties must be set (via the command line or properties file).
 * Performance: In some scenarios, Docker Inspector takes slightly longer to run. However, you may be able to more than offset this difference by following the recommendation under Improving Performance below.
 
-To try the new (pre-release) version of Docker Inspector that has the new REST client mode:
+To try the new (pre-release) version of Docker Inspector that has the new REST client mode, set environment variable DOCKER_INSPECTOR_VERSION to 6.0.0-SNAPSHOT:
 ```
      export DOCKER_INSPECTOR_VERSION=6.0.0-SNAPSHOT
 ```
 
-To try the new REST client mode using the default ports (9000, 9001, 9002): Add the following to the hub-docker-inspector.sh command line:
+This will cause hub-docker-inspector.sh to download and run the 6.0.0-SNAPSHOT version of the Hub Docker Inspector .jar. By default, this will run in command exec mode. To try the new REST client mode using the default ports (9000, 9001, 9002): Add the following to the hub-docker-inspector.sh command line:
 ```
     --imageinspector.service.start=true
 ```
