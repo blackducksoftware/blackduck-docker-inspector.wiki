@@ -1,7 +1,35 @@
-[Overview](https://github.com/blackducksoftware/hub-docker/wiki/Overview)
+# Pre-Release Note for Hub Docker Inspector 6.0.0
 
-[User Documentation](https://github.com/blackducksoftware/hub-docker/wiki/User-Documentation)
+Docker Inspector 6.0.0 will introduce a new mode of execution: REST client mode. In it's original/default “command exec” mode, Docker Inspector executes a Docker Inspector command inside an image inspector container using the equivalent of a “docker exec” command. In the new (optional) REST client mode, instead of the exec, Docker Inspector makes a RESTful web service call to the image inspector container. Eventually, the original command exec mode will be phased out, replaced completely by REST client mode.
 
-[Developer Documentation](https://github.com/blackducksoftware/hub-docker/wiki/Developer-Documentation)
+The advantages of the REST client mode: It will (when we are able to phase out the original command exec mode) enable significant downsizing and simplification of the Docker Inspector code, which should result in lower maintenance costs, and more rapid feature development and bug fixes.
 
-[Release Notes](https://github.com/blackducksoftware/hub-docker/wiki/Release-Notes)
+To the user, the noticeable differences in REST client mode are:
+* Docker Inspector now uses 3 ports on the host machine. 
+* The ports it uses are configurable, so in the case where the user wants to override the defaults, up to 3 additional properties must be set (via the command line or properties file).
+* Performance: In some scenarios, Docker Inspector takes slightly longer to run. However, you may be able to more than offset this difference by following the recommendation under Improving Performance below.
+
+To try the new (pre-release) version of Docker Inspector that has the new REST client mode:
+```
+     export DOCKER_INSPECTOR_VERSION=6.0.0-SNAPSHOT
+```
+
+To try the new REST client mode using the default ports (9000, 9001, 9002): Add the following to the hub-docker-inspector.sh command line:
+```
+    --imageinspector.service.start=true
+```
+
+To adjust the ports used, also add the following to the command line:
+```
+    --imageinspector.service.port.alpine=<first available port>
+    --imageinspector.service.port.alpine=<second available port>
+    --imageinspector.service.port.alpine=<third available port>
+```
+    
+For example:
+* Command exec mode: `./hub-docker-inspector.sh --upload.bdio=false --output.path=/tmp/out --docker.image=alpine:latest`
+* REST client mode: `./hub-docker-inspector.sh --upload.bdio=false --output.path=/tmp/out --docker.image=alpine:latest --imageinspector.service.start=true`
+
+Performance Recommendation
+
+By default, Docker Inspector will stop and remove the image inspector container(s) that it uses. In situations where containers should not be left behind, this is the best mode. For example, this is typically true in CI systems. However, in situations where it is OK to leave containers running, Docker Inspector will run considerably faster (on all runs except the first) if you tell it to leave image inspector containers running, by adding --cleanup.inspector.container=false to the command line.
