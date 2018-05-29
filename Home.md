@@ -30,6 +30,6 @@ For example:
 * Command exec mode: `./hub-docker-inspector.sh --upload.bdio=false --output.path=/tmp/out --docker.image=alpine:latest`
 * REST client mode: `./hub-docker-inspector.sh --upload.bdio=false --output.path=/tmp/out --docker.image=alpine:latest --imageinspector.service.start=true`
 
-Performance Recommendation
+## Performance Recommendation
 
 By default, Docker Inspector will stop and remove the image inspector container(s) that it uses. In situations where containers should not be left behind, this is the best mode. For example, this is typically true in CI systems. However, in situations where it is OK to leave containers running, Docker Inspector will run considerably faster (on all runs except the first) if you tell it to leave image inspector containers running, by adding --cleanup.inspector.container=false to the command line.
