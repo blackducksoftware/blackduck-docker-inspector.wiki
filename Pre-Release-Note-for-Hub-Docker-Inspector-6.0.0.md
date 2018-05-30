@@ -32,7 +32,7 @@ For example:
 
 ## Improving Performance
 
-By default, Docker Inspector will stop and remove the image inspector container(s) that it uses upon completion. In situations where containers should not be left behind (for example: CI system builds), this is the best mode. However, in situations where it is OK to leave containers running, Docker Inspector will run considerably faster (on all runs except the first) if you tell it to leave image inspector containers running, by adding the following property to the command line:
+By default, Docker Inspector will stop and remove the image inspector container(s) that it uses upon completion. In situations where containers should not be left behind (for example: CI system builds), this is the best mode. However, in situations where it is OK to leave containers running, Docker Inspector will run considerably faster (especially on the second and subsequent runs) if you tell it to leave image inspector containers running, by adding the following property to the command line:
 ```
     --cleanup.inspector.container=false
 ```
