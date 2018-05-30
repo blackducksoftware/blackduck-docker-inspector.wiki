@@ -5,7 +5,7 @@ The advantages of the REST client mode: It will (when we are able to phase out t
 To the user, the noticeable differences in REST client mode are:
 * Docker Inspector now uses 3 ports on the host machine. 
 * The ports it uses are configurable, so in the case where the user wants to override the defaults, up to 3 additional properties must be set (via the command line or properties file).
-* Performance: In some scenarios, Docker Inspector takes slightly longer to run. However, you may be able to more than offset this difference by following the recommendation under Improving Performance below.
+* Performance: When inspecting very small images (such as alpine), Docker Inspector may take a little longer to run in REST client mode. However, you may be able to more than offset this difference by following the recommendation under Improving Performance below.
 
 ## Trying Docker Inspector 6.0.0-SNAPSHOT
 
@@ -30,7 +30,7 @@ For example:
 * Command exec mode: `./hub-docker-inspector.sh --upload.bdio=false --output.path=/tmp/out --docker.image=alpine:latest`
 * REST client mode: `./hub-docker-inspector.sh --upload.bdio=false --output.path=/tmp/out --docker.image=alpine:latest --imageinspector.service.start=true`
 
-## Performance Recommendation
+## Improving Performance
 
 By default, Docker Inspector will stop and remove the image inspector container(s) that it uses upon completion. In situations where containers should not be left behind (for example: CI system builds), this is the best mode. However, in situations where it is OK to leave containers running, Docker Inspector will run considerably faster (on all runs except the first) if you tell it to leave image inspector containers running, by adding the following property to the command line:
 ```
