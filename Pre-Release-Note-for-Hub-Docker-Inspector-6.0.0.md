@@ -9,6 +9,33 @@ To the user, the noticeable differences in REST client mode are:
 
 ## Trying Docker Inspector 6.0.0-SNAPSHOT
 
+### Detect Users
+
+To try the new (pre-release) version of Docker Inspector that has the new REST client mode, set environment variable DETECT_DOCKER_PASSTHROUGH_DOCKER_INSPECTOR_VERSION to 6.0.0-SNAPSHOT:
+```
+     export DETECT_DOCKER_PASSTHROUGH_DOCKER_INSPECTOR_VERSION=6.0.0-SNAPSHOT
+```
+
+This will cause hub-docker-inspector.sh (called from Detect) to download and run the 6.0.0-SNAPSHOT version of the Hub Docker Inspector .jar. By default, this will run in command exec mode (the same as version 5.1.0). To try the new REST client mode using the default ports (9000, 9001, 9002): Add the following to the hub-docker-inspector.sh command line:
+```
+    --detect.docker.passthrough.imageinspector.service.start=true
+```
+
+To adjust the ports used, also add the following to the command line:
+```
+    --detect.docker.passthrough.imageinspector.service.port.alpine=<first available port>
+    --detect.docker.passthrough.imageinspector.service.port.alpine=<second available port>
+    --detect.docker.passthrough.imageinspector.service.port.alpine=<third available port>
+```
+    
+For example:
+* Command exec mode: `./hub-detect.sh <Hub credentials arguments> --detect.docker.image=alpine:latest`
+* REST client mode: `./hub-detect.sh <Hub credentials arguments> --detect.docker.image=alpine:latest --detect.docker.passthrough.imageinspector.service.start=true
+
+In REST client mode, some of the log messages will be different, but the results should be identical to command exec mode and Hub Docker Inspector version 5.1.0.
+
+### hub-docker-inspector.sh Users
+
 To try the new (pre-release) version of Docker Inspector that has the new REST client mode, set environment variable DOCKER_INSPECTOR_VERSION to 6.0.0-SNAPSHOT:
 ```
      export DOCKER_INSPECTOR_VERSION=6.0.0-SNAPSHOT
