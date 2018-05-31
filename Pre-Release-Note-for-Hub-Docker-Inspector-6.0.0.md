@@ -65,3 +65,7 @@ By default, Docker Inspector will stop and remove the image inspector container(
 ```
     --cleanup.inspector.container=false
 ```
+If you are using Detect, then add the following property to the command line:
+```
+    --detect.docker.passthrough.cleanup.inspector.container=false
+```
