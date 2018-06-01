@@ -1,6 +1,6 @@
 # Introduction
 
-Docker Inspector 6.0.0 introduces a new “REST client” mode, where Docker Inspector interacts with the containers it uses via HTTP GET operations to REST APIs, rather than via docker exec operations. We suggest you start testing and using the new REST client mode as soon as possible to help ensure a smooth transition. Information on how to use the new REST client mode can be found below. 
+Docker Inspector 6.0.0 introduces a new “REST client” mode, where Docker Inspector interacts with the containers it uses via HTTP GET operations to REST APIs, rather than via docker exec operations as it has previously. We suggest you start testing and using the new REST client mode as soon as possible to help ensure a smooth transition. Information on how to use the new REST client mode can be found below. 
 
 In REST client mode:
 * Docker Inspector uses 3 ports on the host machine. It uses these ports to communicate with its own container-based services via HTTP GET operations on localhost URLs.
