@@ -8,7 +8,7 @@ In REST client mode:
 
 # docker exec mode retirement plan
 
-In Docker Inspector 6.x, Docker Inspector runs in docker exec mode by default. REST client mode is available as an option (see below).
+In Docker Inspector 6.x, Docker Inspector runs in docker exec mode by default. REST client mode is available as an option.
 
 In Docker Inspector 7.x, Docker Inspector will run in REST client mode by default, but it will be possible to enable docker exec mode by setting a property. Docker exec mode should only be used as a temporary workaround in case of problems running in REST client mode.
 
