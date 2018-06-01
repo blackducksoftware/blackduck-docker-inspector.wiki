@@ -8,7 +8,7 @@ In REST client mode:
 
 # Using REST client mode in Docker Inspector 6.x
 
-## hub-docker-inspector.sh Users
+## hub-docker-inspector.sh users
 
 To use the new REST client mode using the default ports (9000, 9001, 9002): Add the following to the hub-docker-inspector.sh command line:
 ```
@@ -28,7 +28,7 @@ For example:
 
 In REST client mode, some of the log messages will be different, but the results should be identical to docker exec mode and version 5.1.0.
 
-## Detect Users
+## Detect users
 
 To use the new REST client mode using the default ports (9000, 9001, 9002): Add the following to the hub-docker-inspector.sh command line:
 ```
