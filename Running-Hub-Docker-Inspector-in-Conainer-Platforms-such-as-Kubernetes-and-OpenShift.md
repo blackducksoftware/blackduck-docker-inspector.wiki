@@ -10,7 +10,7 @@ To run in a container application platform like Kubernetes or OpenShift, you mus
 
 The instructions below are written for Kubernetes. We believe they can also be useful (as an example) when deploying Hub Docker Inspector in OpenShift.
 
-# Running Hub Docker Inspector in Kubernetes
+# Running Hub Docker Inspector, via Detect, in Kubernetes
 
 ## Deploying the Image Inspector Service
 
