@@ -4,7 +4,7 @@ Because the security model of container application platforms like Kubernetes an
 
 To run in a container application platform like Kubernetes or OpenShift, you must:
 1. Invoke Hub Docker Inspector via Hub Detect. If you are not already doing so, please refer to the [Hub Detect documentation](https://blackducksoftware.atlassian.net/wiki/spaces/INTDOCS/pages/49131875/Hub+Detect) to learn how to do this. 
-1. Create a shared volume that the different containers/services will use to exchange files.
+1. Create a directory that will be shared as a volume, that the different containers/services will use to exchange files.
 2. Deploy the image inspector service containers (with access to that shared volume) in your cluster.
 3. Add arguments to your Hub Docker Inspector or Hub Detect command line to instruct it to use that image inspector service.
 
