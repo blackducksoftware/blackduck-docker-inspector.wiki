@@ -11,3 +11,5 @@ The instructions below are written for Kubernetes. We believe they can also be u
 
 # Running Hub Docker Inspector in Kubernetes
 
+1. Create a directory that will be shared (via a volume) by the machine or container that runs Hub Docker Inspector or Detect, and the three image inspector containers.
+2. Download the following template deployment files: 
