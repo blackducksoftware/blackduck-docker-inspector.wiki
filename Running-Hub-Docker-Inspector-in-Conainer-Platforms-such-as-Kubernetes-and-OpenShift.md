@@ -23,4 +23,9 @@ The instructions below are written for Kubernetes. We believe they can also be u
 ## Instructing Hub Detect to use the Deployed Image Inspector Service
 
 You must tell Hub Detect to use the deployed image inspector service by adding the following arguments to the hub-docker-inspector.sh command line:
-* --detect.docker.passthrough.imageinspector.service.url=http://<your_cluster_ip>:9000
+```
+--detect.docker.passthrough.imageinspector.service.url=http://<imageinspector_service_ip>:<imageinspector_service_port> # default port: 9000
+--detect.docker.passthrough.shared.dir.path.local=<path to shared dir>
+--detect.docker.passthrough.shared.dir.path.imageinspector=/opt/blackduck/shared
+```
+
