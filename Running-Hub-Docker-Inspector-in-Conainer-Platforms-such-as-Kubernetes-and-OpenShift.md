@@ -14,7 +14,7 @@ The instructions below are written for Kubernetes. We believe they can also be u
 
 ## Deploying the Image Inspector Service
 
-1. Create a directory that will be shared (via a volume) by the machine or container that runs Hub Docker Inspector or Detect, and the three image inspector containers.
+1. Create a directory that will be shared (via a volume) by the machine or container that runs Hub Detect, and the three image inspector containers.
 2. Download the template deployment files found in [the kubernetes deployment directory on github](https://github.com/blackducksoftware/hub-docker-inspector/tree/master/deployment/kubernetes).
 3. Edit kube-imageinspector-service.yml as described in the comments at the top of the file.
 4. Create the namespace: kubectl create -f deployment/kubernetes/kube-imageinspector-namespace.yml
