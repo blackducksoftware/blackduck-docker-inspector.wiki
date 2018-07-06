@@ -1,15 +1,26 @@
 # Background
 
-Because the security model of container application platforms like Kubernetes and OpenShift differs from that of Docker, Hub Docker Inspector (whether invoked directly, or via Detect) must be run differently on these platforms.
+Because the security model of container application platforms like Kubernetes and OpenShift differs from that of Docker, Hub Docker Inspector (which is usually invoked via Hub Detect) must be run differently on these platforms.
 
-To run in a container application platform like Kubernetes or OpenShift, you will:
+To run in a container application platform like Kubernetes or OpenShift, you must:
+1. Invoke Hub Docker Inspector via Hub Detect. If you are not already doing so, please refer to the [Hub Detect documentation](https://blackducksoftware.atlassian.net/wiki/spaces/INTDOCS/pages/49131875/Hub+Detect) to learn how to do this. 
 1. Create a shared volume that the different containers/services will use to exchange files.
-2. Deploy three image inspector containers (with access to that shared volume) in your cluster.
-3. Add arguments to your Hub Docker Inspector or Hub Detect command line to instruct it to use those image inspector containers.
+2. Deploy the image inspector service containers (with access to that shared volume) in your cluster.
+3. Add arguments to your Hub Docker Inspector or Hub Detect command line to instruct it to use that image inspector service.
 
 The instructions below are written for Kubernetes. We believe they can also be useful (as an example) when deploying Hub Docker Inspector in OpenShift.
 
 # Running Hub Docker Inspector in Kubernetes
 
+## Deploying the Image Inspector Service
+
 1. Create a directory that will be shared (via a volume) by the machine or container that runs Hub Docker Inspector or Detect, and the three image inspector containers.
-2. Download the following template deployment files: 
+2. Download the template deployment files found in [the kubernetes deployment directory on github](https://github.com/blackducksoftware/hub-docker-inspector/tree/master/deployment/kubernetes).
+3. Edit kube-imageinspector-service.yml as described in the comments at the top of the file.
+4. Create the namespace: kubectl create -f deployment/kubernetes/kube-imageinspector-namespace.yml
+5. Create the imageinspector service: kubectl create -f deployment/kubernetes/kube-imageinspector-service.yml
+
+## Instructing Hub Detect to use the Deployed Image Inspector Service
+
+You must tell Hub Detect to use the deployed image inspector service by adding the following arguments to the hub-docker-inspector.sh command line:
+* --detect.docker.passthrough.imageinspector.service.url=http://<your_cluster_ip>:9000
