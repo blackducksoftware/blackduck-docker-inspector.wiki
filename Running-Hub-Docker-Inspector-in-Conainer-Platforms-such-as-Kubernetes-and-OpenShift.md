@@ -25,7 +25,11 @@ The instructions below are written for Kubernetes. We believe they can also be u
 You must tell Hub Detect to use the deployed image inspector service by adding the following arguments to the hub-docker-inspector.sh command line:
 ```
 --detect.docker.passthrough.imageinspector.service.url=http://<imageinspector_service_ip>:<imageinspector_service_port> # default port: 9000
---detect.docker.passthrough.shared.dir.path.local=<path to shared dir>
+--detect.docker.passthrough.shared.dir.path.local=<Hub Detect machine's path to shared dir>
 --detect.docker.passthrough.shared.dir.path.imageinspector=/opt/blackduck/shared
 ```
 
+## Troubleshooting Notes
+
+* If you are using the `--detect.docker.image.tar` argument and you get the error `Error inspecting image: String index out of range: <some integer>`, be sure that the tarfile is in or under the shared directory.
+* If you get the error `There was a problem trying to GET this item: http://<imageinspector_service_ip>:<imageinspector_container_port>/getBdio?...`: Lookup the imageinspector container port in deployment/kubernetes/kube-imageinspector-service.yml to determine which imageinspector container reported the error. Then check that container's log for more details.
