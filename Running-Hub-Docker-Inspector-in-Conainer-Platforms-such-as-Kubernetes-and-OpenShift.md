@@ -6,7 +6,7 @@ To run in a container application platform like Kubernetes or OpenShift, you mus
 1. Invoke Hub Docker Inspector via Hub Detect. If you are not already doing so, please refer to the [Hub Detect documentation](https://blackducksoftware.atlassian.net/wiki/spaces/INTDOCS/pages/49131875/Hub+Detect) to learn how to do this. 
 1. Create a directory that will be shared as a volume, that the different containers/services will use to exchange files.
 2. Deploy the image inspector service (a pod with three containers), with access to that volume, in your cluster.
-3. Add arguments to your Hub Docker Inspector or Hub Detect command line to instruct it to use that image inspector service.
+3. Add arguments to your Hub Docker Inspector or Hub Detect command line to instruct Hub Detect to use that image inspector service.
 
 The instructions below are written for Kubernetes. We believe they can also be useful (as an example) when deploying Hub Docker Inspector in OpenShift.
 
