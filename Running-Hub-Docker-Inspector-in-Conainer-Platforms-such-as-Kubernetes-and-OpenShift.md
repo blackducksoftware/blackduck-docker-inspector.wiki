@@ -2,7 +2,7 @@
 
 Because the security model of container application platforms like Kubernetes and OpenShift differs from that of Docker, Hub Docker Inspector (which is usually invoked via Hub Detect) must be run differently on these platforms.
 
-To run in a container application platform like Kubernetes or OpenShift, you must:
+Here's a high level overview of what you must do to run in a container application platform like Kubernetes or OpenShift (see below for more details):
 1. Invoke Hub Docker Inspector via Hub Detect. If you are not already doing so, please refer to the [Hub Detect documentation](https://blackducksoftware.atlassian.net/wiki/spaces/INTDOCS/pages/49131875/Hub+Detect) to learn how to do this. 
 1. Create a directory that will be shared as a volume, that the different containers/services will use to exchange files.
 2. Deploy the image inspector service (a pod with three containers), with access to that volume, in your cluster.
@@ -15,7 +15,11 @@ The instructions below are written for Kubernetes. We believe they can also be u
 ## Deploying the Image Inspector Service
 
 1. Create a directory that will be shared (via a volume) by the machine or container that runs Hub Detect, and the three image inspector containers.
-2. Download the template deployment files found in [the kubernetes deployment directory on github](https://github.com/blackducksoftware/hub-docker-inspector/tree/master/deployment/kubernetes).
+2. Download the template deployment files found in [the kubernetes deployment directory on github](https://github.com/blackducksoftware/hub-docker-inspector/tree/master/deployment/kubernetes):
+```
+curl -O https://raw.githubusercontent.com/blackducksoftware/hub-docker-inspector/master/deployment/kubernetes/kube-imageinspector-namespace.yml
+curl -O https://raw.githubusercontent.com/blackducksoftware/hub-docker-inspector/master/deployment/kubernetes/kube-imageinspector-service.yml
+```
 3. Edit kube-imageinspector-service.yml as described in the comments at the top of the file.
 4. Create the namespace: `kubectl create -f deployment/kubernetes/kube-imageinspector-namespace.yml`
 5. Create the imageinspector service: `kubectl create -f deployment/kubernetes/kube-imageinspector-service.yml`
