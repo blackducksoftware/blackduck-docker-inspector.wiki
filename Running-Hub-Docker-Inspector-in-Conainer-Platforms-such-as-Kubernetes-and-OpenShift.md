@@ -21,8 +21,8 @@ curl -O https://raw.githubusercontent.com/blackducksoftware/hub-docker-inspector
 curl -O https://raw.githubusercontent.com/blackducksoftware/hub-docker-inspector/master/deployment/kubernetes/kube-imageinspector-service.yml
 ```
 3. Edit kube-imageinspector-service.yml as described in the comments at the top of the file.
-4. Create the namespace: `kubectl create -f deployment/kubernetes/kube-imageinspector-namespace.yml`
-5. Create the imageinspector service: `kubectl create -f deployment/kubernetes/kube-imageinspector-service.yml`
+4. Create the namespace: `kubectl create -f kube-imageinspector-namespace.yml`
+5. Create the imageinspector service: `kubectl create -f kube-imageinspector-service.yml`
 
 ## Instructing Hub Detect to use the Deployed Image Inspector Service
 
