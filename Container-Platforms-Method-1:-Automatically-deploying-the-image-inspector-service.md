@@ -10,7 +10,7 @@ The ability to run in container application platforms is currently only availabl
 
 # Determining the image inspector service IP address
 
-In this document, "service" refers to "web service" (not, say, "Kubernetes service", or "OpenShift service"). The web service is created using only Docker commands (docker create..., docker start...).
+In this document, "image inspector service" refers to a web service (not, say, a Kubernetes service", or an OpenShift service). The web service is launched using only Docker commands (docker create..., docker start...).
 
 When you use the method described below, Hub Docker Inspector will start a container that runs a web service (the image inspector service). Hub Docker Inspector will then make requests to that service.  You will need to provide Hub Docker Inspector with the IP address of that service.
 
