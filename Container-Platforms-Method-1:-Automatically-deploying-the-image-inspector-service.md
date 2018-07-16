@@ -26,16 +26,21 @@ To instruct Hub Docker Inspector, invoked from Detect, to start and use the imag
 
 For example:
 ```
-./hub-detect.sh --blackduck.hub.url=https://hub.mydomain.com --blackduck.hub.username=hubuser --blackduck.hub.password=hubpassword --detect.docker.passthrough.imageinspector.service.start=true --detect.docker.passthrough.imageinspector.service.url=http://999.999.999.999:9002  --detect.docker.image=alpine:latest
+./hub-detect.sh --blackduck.hub.url=https://hub.mydomain.com --blackduck.hub.username=hubuser \
+--blackduck.hub.password=hubpassword --detect.docker.passthrough.imageinspector.service.start=true \
+--detect.docker.passthrough.imageinspector.service.url=http://999.999.999.999:9002  \
+--detect.docker.image=alpine:latest
 ```
 
 # Running Hub Docker Inspector directly
 
-To instruct Hub Docker Inspector, when invoked from Detect, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
+To instruct Hub Docker Inspector, when invoked directly, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
 * `--imageinspector.service.start=true`
 * `--imageinspector.service.url=http://<image inspector service IP address>:9002`
 
 For example:
 ```
-./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=hubuser --hub.password=hubpassword --imageinspector.service.start=true --imageinspector.service.url=http://999.999.999.999:9002 --docker.image=alpine:latest
+./hub-docker-inspector.sh --hub.url=https://hub.mydomain.com --hub.username=hubuser \
+--hub.password=hubpassword --imageinspector.service.start=true \
+--imageinspector.service.url=http://999.999.999.999:9002 --docker.image=alpine:latest
 ```
