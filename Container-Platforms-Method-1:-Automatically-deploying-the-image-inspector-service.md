@@ -1,6 +1,6 @@
 # Background
 
-Hub Docker Inspector was designed for, and must continue to support, pure Docker environments. This provides some challenges running inside container application platforms like Kubernetes and OpenShift. Due to differences between these environments, Hub Docker Inspector (which is usually invoked via Hub Detect) must be run differently on container application platforms.
+Hub Docker Inspector is designed to run in pure Docker environments. This provides some challenges running inside container application platforms like Kubernetes and OpenShift. Due to differences between these environments, Hub Docker Inspector (which is usually invoked via Hub Detect) must be run differently on container application platforms.
 
 The simplest way to run Hub Docker Inspector in a container application platform is to run it in Rest Client mode, and provide it with the image inspector service URL.
 
