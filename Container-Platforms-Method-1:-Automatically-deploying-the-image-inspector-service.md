@@ -12,15 +12,15 @@ The ability to run in container application platforms is currently only availabl
 
 In this document, "image inspector service" refers to a web service (not, say, a Kubernetes service, or an OpenShift service). The web service is launched using only Docker commands (docker create..., docker start...).
 
-When you use the method described below, Hub Docker Inspector will start a container that runs a web service (the image inspector service). Hub Docker Inspector will then make requests to that service.  You will need to provide Hub Docker Inspector with the IP address of that service.
+When you use the method described below, Hub Docker Inspector will start a container that runs the image inspector service, and then make requests to that service.  When you run Hub Docker Inspector in a container application platform, you will need to provide Hub Docker Inspector with the IP address of that service.
 
-In the container application platforms tested so far, the IP address of the image inspector service is the IP address of the docker engine. You can convert the value of the environment variable DOCKER_HOST to the image inspector URL by changing the scheme to "http", and changing the port to "9002". For example, if the value of environment variable DOCKER_HOST is tcp://192.168.99.100:2376, then the image inspector URL is http://192.168.99.100:9002.
+The IP address of the image inspector service will be the IP address of the docker engine. You can convert the value of the environment variable DOCKER_HOST to the image inspector URL by changing the scheme to "http", and changing the port to "9002". For example, if the value of environment variable DOCKER_HOST is tcp://192.168.99.100:2376, then the image inspector URL is http://192.168.99.100:9002.
 
-(In fact, that port is configurable, so if you specify different values for the image inspector ports when you run Hub Docker Inspector, you may need to adjust that port number accordingly.) 
+(In fact, that port number is configurable, so if you specify different values for the image inspector ports when you run Hub Docker Inspector, you may need to adjust that port number accordingly.) 
 
 # Running Hub Docker Inspector via Detect
 
-To instruct Hub Docker Inspector, when invoked from Detect, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
+To instruct Hub Docker Inspector, invoked from Detect, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
 * `--detect.docker.passthrough.imageinspector.service.start=true`
 * `--detect.docker.passthrough.imageinspector.service.url=http://<image inspector service IP address>:9002`
 
