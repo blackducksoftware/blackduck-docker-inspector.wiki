@@ -1,8 +1,8 @@
 # Background
 
-Because the security model of container application platforms like Kubernetes and OpenShift differs from that of Docker, Hub Docker Inspector (which is usually invoked via Hub Detect) must be run differently on these platforms.
+Hub Docker Inspector is designed to run in pure Docker environments. This provides some challenges running inside container application platforms like Kubernetes and OpenShift. Due to differences between these environments, Hub Docker Inspector (which is usually invoked via Hub Detect) must be run differently on container application platforms.
 
-Here's a high level overview of what you must do to run in a container application platform like Kubernetes or OpenShift (see below for more details):
+This page describes an approach where you configure your environment to start the image inspector service (instead of letting Hub Docker Inspector start it). Here's a high level overview of what you must do (see below for more details):
 1. Invoke Hub Docker Inspector via Hub Detect. If you are not already doing so, please refer to the [Hub Detect documentation](https://blackducksoftware.atlassian.net/wiki/spaces/INTDOCS/pages/49131875/Hub+Detect) to learn how to do this. 
 1. Create a directory that will be shared as a volume, that the different containers/services will use to exchange files.
 2. Deploy the image inspector service (a pod with three containers), with access to that volume, in your cluster.
