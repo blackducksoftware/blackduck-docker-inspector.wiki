@@ -22,4 +22,4 @@ Follow the instructions in setup.txt to deploy and test the image inspector serv
 ## Troubleshooting Notes
 
 * If you are using the `--detect.docker.image.tar` argument and you get the error `Error inspecting image: String index out of range: <some integer>`, be sure that the tarfile is in or under the shared directory.
-* If you get the error `There was a problem trying to GET this item: http://<imageinspector_service_ip>:<imageinspector_container_port>/getBdio?...`: Lookup the imageinspector container port in deployment/kubernetes/kube-imageinspector-service.yml to determine which imageinspector container reported the error. Then check that container's log for more details.
+* If you get the error `There was a problem trying to GET this item: http://hub-imageinspector-ws-<inspectorname>.hub-imageinspector-ws/getBdio?...`: Check the named inspector's log for details on the error.
