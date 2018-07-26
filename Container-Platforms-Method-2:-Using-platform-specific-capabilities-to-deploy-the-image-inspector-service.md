@@ -17,7 +17,7 @@ Detailed instructions on deploying and using a test environment in Kubernetes ca
 curl -O https://raw.githubusercontent.com/blackducksoftware/hub-docker-inspector/master/deployment/kubernetes/setup.txt
 ```
 
-Follow the instructions in setup.txt to deploy and test the image inspector services, and a very simple example build machine.
+Follow the instructions in setup.txt to deploy and test the image inspector services, using a simplified simulation of a build machine.
 
 ## Troubleshooting Notes
 
