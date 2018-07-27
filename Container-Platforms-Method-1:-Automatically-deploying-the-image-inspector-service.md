@@ -34,6 +34,8 @@ For example:
 --detect.docker.image=alpine:latest
 ```
 
+If your /tmp directory is a symbolic link, you will also need to set the value of detect.docker.passthrough.shared.dir.path.local to point to a directory with no symbolic link in the path.
+
 # Running Hub Docker Inspector directly
 
 To instruct Hub Docker Inspector, when invoked directly, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
@@ -48,3 +50,5 @@ For example:
 --imageinspector.service.url=http://999.999.999.999:9002 \
 --docker.image=alpine:latest
 ```
+
+If your /tmp directory is a symbolic link, you will also need to set the value of shared.dir.path.local to point to a directory with no symbolic link in the path.
