@@ -1,4 +1,4 @@
-CircleCI is a CI/CD solution that includes Docker support. To run Hub Docker Inspector from CircleCI, use the `machine` executor, and set `imageinspector.service.start=true`. For example, you could use the following config.yml to invoke Hub Docker Inspector via detect from a CircleCI config.yml file:
+CircleCI is a CI/CD solution that includes Docker support. To run Hub Docker Inspector from CircleCI, use the `machine` executor, and set `imageinspector.service.start=true`. For example, you could use the following config.yml to invoke Hub Docker Inspector via detect from CircleCI:
 
 ```
 version: 2
