@@ -14,7 +14,7 @@ Here are two possible approaches to determining the image inspector IP address o
 
 ## Determining the image inspector IP address or hostname using kubectl
 
-The image inspector service will usually run on the virtual machine on which the container application platform runs. You can get this by running `kubectl cluster-info` and getting the IP address or server name from the Kubernetes master URL. For example, if `kubectl cluster-info` prints "Kubernetes master is running at https://192.168.99.100:8443", then the image inspector URL is http://192.168.99.100:9002.
+The image inspector service will usually run on the virtual machine on which the container application platform runs. In Kubernetes you can get this by running `kubectl cluster-info` and getting the IP address or server name from the Kubernetes master URL. For example, if `kubectl cluster-info` prints "Kubernetes master is running at https://192.168.99.100:8443", then the image inspector URL is http://192.168.99.100:9002.
 
 ## Determining the image inspector IP address or hostname from DOCKER_HOST
 
