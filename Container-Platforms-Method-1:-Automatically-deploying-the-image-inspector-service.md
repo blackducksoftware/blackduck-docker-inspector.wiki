@@ -8,9 +8,17 @@ The simplest way to run Hub Docker Inspector in a container application platform
 
 In this document, "image inspector service" refers to a web service (not, say, a Kubernetes service, or an OpenShift service). The web service is launched using only Docker commands (docker create..., docker start...).
 
-When you use the method described below, Hub Docker Inspector will start a container that runs the image inspector service, and then make requests to that service.  When you run Hub Docker Inspector in a container application platform, you will need to provide Hub Docker Inspector with the IP address of that service.
+When you use the method described below, Hub Docker Inspector will start a container that runs the image inspector service, and then make requests to that service.  When you run Hub Docker Inspector in a container application platform, you will need to provide Hub Docker Inspector with the IP address or hostname of that service.
 
-The IP address of the image inspector service will be the IP address of the docker engine. You can convert the value of the environment variable DOCKER_HOST to the image inspector URL by changing the scheme to "http", and changing the port to "9002". For example, if the value of environment variable DOCKER_HOST is tcp://192.168.99.100:2376, then the image inspector URL is http://192.168.99.100:9002.
+Here are two possible approaches to determining the image inspector IP address or hostname:
+
+## Determining the VM IP address using kubectl
+
+The image inspector service will usually run on the virtual machine on which the container application platform runs. You can get this by running `kubectl cluster-info` and getting the IP address or server name from the Kubernetes master URL. For example, if `kubectl cluster-info` prints "Kubernetes master is running at https://192.168.99.100:8443", then the image inspector URL is http://192.168.99.100:9002.
+
+## Determining the VM IP address from DOCKER_HOST
+
+If you are not able to run kubectl, you may be able to get the image inspector service hostname or IP from the value of the DOCKER_HOST environment variable. The image inspector service will run on the docker engine host. If you have access to it, you can convert the value of the environment variable DOCKER_HOST to the image inspector URL by changing the scheme to "http", and changing the port to "9002". For example, if the value of environment variable DOCKER_HOST is tcp://192.168.99.100:2376, then the image inspector URL is http://192.168.99.100:9002.
 
 (In fact, that port number is configurable, so if you specify different values for the image inspector ports when you run Hub Docker Inspector, you may need to adjust that port number accordingly.) 
 
