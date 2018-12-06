@@ -2,7 +2,7 @@
 
 Black Duck Docker Inspector can be run in pure Docker environments, or inside container application platforms like Kubernetes and OpenShift. Due to differences between these environments, Black Duck Docker Inspector (which is usually invoked via Detect) must be run differently in container application platforms.
 
-The simplest way to run Black Duck Docker Inspector in a container application platform is to run it in Rest Client mode, and provide it with the image inspector service URL. This works in some environments, but not in others, due to differences in the way different environments treat mounted volumes, and the different ways companies configure these environments.
+The simplest way to run Black Duck Docker Inspector in a container application platform is to run it in HTTP Client mode, and provide it with the image inspector service URL. This works in some environments, but not in others, due to differences in the way different environments treat mounted volumes, and the different ways companies configure these environments.
 
 # Determining the image inspector service IP address
 
