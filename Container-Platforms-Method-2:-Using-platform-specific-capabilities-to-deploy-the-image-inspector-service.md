@@ -12,7 +12,7 @@ The instructions below are written for Kubernetes. We believe they can also be u
 
 # Running Black Duck Docker Inspector, via Detect, in Kubernetes
 
-Detailed instructions on deploying and using a test environment in Kubernetes can be found in the file setup.txt in the Kubernetes deployment directory. To download it:
+Instructions on deploying and using a simple test environment in Kubernetes can be found in the file setup.txt in the Kubernetes deployment directory. To download it:
 ```
 curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-inspector/master/deployment/kubernetes/setup.txt
 ```
@@ -21,7 +21,7 @@ Follow the instructions in setup.txt to deploy and test the image inspector serv
 
 # Running Black Duck Docker Inspector, via Detect, in OpenShift
 
-Detailed instructions on deploying and using a test environment in OpenShift can be found in the file setup.txt in the OpenShift deployment directory. To download it:
+Instructions on deploying and using a simple test environment in OpenShift can be found in the file setup.txt in the OpenShift deployment directory. To download it:
 ```
 curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-inspector/master/deployment/openshift/setup.txt
 ```
