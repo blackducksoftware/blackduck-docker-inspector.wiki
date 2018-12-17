@@ -19,6 +19,11 @@ curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-ins
 
 Follow the instructions in setup.txt to deploy and test the image inspector services, using a simplified simulation of a build machine.
 
+In this example:
+* The build machine and the three image inspector services each run in their own pod.
+* The shared directory is a hostPath volume.
+* HTTP communication between services uses Service URLs.
+
 # Running Black Duck Docker Inspector, via Detect, in OpenShift
 
 Instructions on deploying and using a simple test environment in OpenShift can be found in the file setup.txt in the OpenShift deployment directory. To download it:
@@ -27,6 +32,11 @@ curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-ins
 ```
 
 Follow the instructions in setup.txt to deploy and test the image inspector services, using a simplified simulation of a build machine.
+
+In this example:
+* The build machine and the three image inspector services all run in the same pod pod.
+* The shared directory is an emptyDir volume.
+* HTTP communication between services uses localhost URLs (each service on a different port).
 
 ## Troubleshooting Notes
 
