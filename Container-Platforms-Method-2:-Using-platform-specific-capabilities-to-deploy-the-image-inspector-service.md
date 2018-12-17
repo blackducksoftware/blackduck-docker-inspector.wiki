@@ -19,6 +19,15 @@ curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-ins
 
 Follow the instructions in setup.txt to deploy and test the image inspector services, using a simplified simulation of a build machine.
 
+# Running Black Duck Docker Inspector, via Detect, in OpenShift
+
+Detailed instructions on deploying and using a test environment in OpenShift can be found in the file setup.txt in the OpenShift deployment directory. To download it:
+```
+curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-inspector/master/deployment/openshift/setup.txt
+```
+
+Follow the instructions in setup.txt to deploy and test the image inspector services, using a simplified simulation of a build machine.
+
 ## Troubleshooting Notes
 
 * If you are using the `--detect.docker.image.tar` argument and you get the error `Error inspecting image: String index out of range: <some integer>`, be sure that the tarfile is in or under the shared directory.
