@@ -9,3 +9,5 @@ To see a simple example that illustrates this approach, use the following comman
 curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-inspector/master/deployment/docker/runDetectInImageDir/runDetectInImageDir.sh
 curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-inspector/master/deployment/docker/runDetectInImageDir/Dockerfile
 ```
+
+Please review the script before running it to make sure the side effects (files and directories that it creates) are OK. Remember to make the script executable before you run it. 
