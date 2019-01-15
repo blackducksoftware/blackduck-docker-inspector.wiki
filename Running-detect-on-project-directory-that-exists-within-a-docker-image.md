@@ -10,4 +10,4 @@ curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-ins
 curl -O https://raw.githubusercontent.com/blackducksoftware/blackduck-docker-inspector/master/deployment/docker/runDetectInImageDir/Dockerfile
 ```
 
-Please review the script before running it to make sure the side effects (files and directories that it creates) are OK. Remember to make the script executable before you run it. 
+Please review the script before running it to make sure the side effects (files and directories that it creates) are OK. You'll need to make the script executable before you run it. 
