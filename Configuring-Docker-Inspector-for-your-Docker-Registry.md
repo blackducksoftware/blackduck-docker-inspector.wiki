@@ -6,3 +6,5 @@ But there are also other ways to configure docker-java. Details on how to config
 
 Docker Inspector does not override any of the configuration settings in the code, so any of the other methods (properties, system properties, system environment) should work.
 
+If you choose to set environment variables, and you are calling Docker Inspector from detect, you will need to prefix the environment variable names with "DETECT_DOCKER_PASSTHROUGH_" to instruct detect to pass them on to Docker inspector. So in that scenario, instead of "export SOMENAME=value", use "export DETECT_DOCKER_PASSTHROUGH_SOMENAME=value".
+
