@@ -11,5 +11,6 @@ If you choose to use environment variables, and you are calling Docker Inspector
 If you choose to use system properties (normally set using java -D), and you are calling Docker Inspector from Detect, you will need to put the properties in a file (e.g. mydockerproperties.properties) and use 
 ```
 --detect.docker.passthrough.system.properties.path=mydockerproperties.properties
-``` to point Docker Inspector to those property settings.
+```
+to point Docker Inspector to those property settings.
 
