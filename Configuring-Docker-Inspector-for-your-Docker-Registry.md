@@ -8,5 +8,8 @@ Docker Inspector does not override any of the configuration settings in the code
 
 If you choose to use environment variables, and you are calling Docker Inspector from Detect, you will need to prefix the environment variable names with "DETECT_DOCKER_PASSTHROUGH_" to instruct detect to pass them on to Docker inspector. So in that scenario, instead of "export SOMENAME=value", use "export DETECT_DOCKER_PASSTHROUGH_SOMENAME=value".
 
-If you choose to use system properties (normally set using java -D), and you are calling Docker Inspector from Detect, you will need to put the properties in a file (e.g. mydockerproperties.properties) and use --detect.docker.passthrough.system.properties.path=mydockerproperties.properties to point Docker Inspector to those property settings.
+If you choose to use system properties (normally set using java -D), and you are calling Docker Inspector from Detect, you will need to put the properties in a file (e.g. mydockerproperties.properties) and use 
+```
+--detect.docker.passthrough.system.properties.path=mydockerproperties.properties
+``` to point Docker Inspector to those property settings.
 
