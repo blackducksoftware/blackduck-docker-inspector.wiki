@@ -24,16 +24,16 @@ If you are not able to run kubectl, you may be able to get the image inspector s
 
 # Running Black Duck Docker Inspector via Detect
 
-To instruct Black Duck Docker Inspector, invoked from Detect, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
-* `--detect.docker.passthrough.imageinspector.service.start=true`
-* `--detect.docker.passthrough.imageinspector.service.url=http://<image inspector service IP address>:9002`
+To instruct Black Duck Docker Inspector, invoked from Detect, to start and use the image inspector service in a container application platform, add the following argument to the command line:
+```
+--detect.docker.passthrough.imageinspector.service.url=http://<image inspector service IP address>:9002
+```
 
 For example:
 ```
 ./hub-detect.sh \
 --blackduck.url=https://blackduck.mydomain.com --blackduck.username=blackduckuser \
 --blackduck.password=blackduckpassword \
---detect.docker.passthrough.imageinspector.service.start=true \
 --detect.docker.passthrough.imageinspector.service.url=http://999.999.999.999:9002  \
 --detect.docker.image=alpine:latest
 ```
@@ -42,15 +42,16 @@ If your /tmp directory is a symbolic link, you will also need to set the value o
 
 # Running Black Duck Docker Inspector directly
 
-To instruct Black Duck Docker Inspector, when invoked directly, to start and use the image inspector service in a container application platform, add the following arguments to the command line:
-* `--imageinspector.service.start=true`
-* `--imageinspector.service.url=http://<image inspector service IP address>:9002`
+To instruct Black Duck Docker Inspector, when invoked directly, to start and use the image inspector service in a container application platform, add the following argument to the command line:
+```
+--imageinspector.service.url=http://<image inspector service IP address>:9002
+```
 
 For example:
 ```
 ./blackduck-docker-inspector.sh \
 --blackduck.url=https://blackduck.mydomain.com --blackduck.username=blackduckuser \
---blackduck.password=blackduckpassword --imageinspector.service.start=true \
+--blackduck.password=blackduckpassword \
 --imageinspector.service.url=http://999.999.999.999:9002 \
 --docker.image=alpine:latest
 ```
