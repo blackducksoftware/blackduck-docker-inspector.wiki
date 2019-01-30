@@ -4,4 +4,4 @@ When given a saved docker tarfile (--docker.tar=image.tar), Docker Inspector req
 ```
 skopeo copy oci:alpine-oci docker-archive:alpine-docker.tar
 ```
-will convert an OCI image directory alpine-oci to a Docker Image Specification v1.2.0 format file alpine-docker.tar that Docker Inspector can process.
+will convert an OCI image directory alpine-oci to a Docker Image Specification v1.2.0 format file alpine-docker.tar that Docker Inspector can process when passed in with the --docker.tar=alpine-docker.tar command line argument.
