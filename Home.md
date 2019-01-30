@@ -5,5 +5,5 @@ Supplemental documentation:
 * [Running Hub Docker Inspector in CircleCI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Black-Duck-Docker-Inspector-in-CircleCI)
 * [Configuring Docker Inspector for your Docker registry](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Configuring-Docker-Inspector-for-your-Docker-Registry)
 * [Inspecting Multiple Images Faster in a Docker Environment](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Inspecting-Multiple-Images-Faster-in-a-Docker-Environment)
-* [Running detect on project directory that exists within a docker image](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-detect-on-project-directory-that-exists-within-a-docker-image)
+* [Running Detect on project directory that exists within a docker image](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Detect-on-project-directory-that-exists-within-a-docker-image)
 * [Running Docker Inspector on Open Container Initiative (OCI) images](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Docker-Inspector-on-Open-Container-Initiative-(OCI)-images)
