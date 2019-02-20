@@ -1,4 +1,4 @@
-If you want to scan (with iScan) a single directory within an image, here at a very high level is how it could be done:
+If you want to scan (with iScan) a specific directory within an image, here at a very high level is how it could be done:
  
 1. Run docker inspector on the target image to get the container file system. You could also do this using detect using `--detect.docker.passthrough.*` properties. Include the following Docker Inspector properties:
 ```
