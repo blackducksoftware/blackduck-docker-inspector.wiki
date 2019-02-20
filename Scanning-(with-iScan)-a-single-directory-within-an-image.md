@@ -3,7 +3,7 @@ If you want to scan (with iScan) a single directory within an image, here at a v
 1. Run docker inspector on the target image to get the container file system. You could also do this using detect using `--detect.docker.passthrough.*` properties. Include the following Docker Inspector properties:
 ```
 --upload.bdio=false                        # disable BDIO upload
---output.include.containerfilesystem=true  # tell docker to output the container file system
+--output.include.containerfilesystem=true  # tell DI to output the container file system
 --output.path=<your output dir>            # tell DI where to put the output
 ```
 2. Locate the container file system in the output dir (*.tar.gz) and untar it
