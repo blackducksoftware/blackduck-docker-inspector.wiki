@@ -7,3 +7,4 @@ Supplemental documentation:
 * [Inspecting Multiple Images Faster in a Docker Environment](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Inspecting-Multiple-Images-Faster-in-a-Docker-Environment)
 * [Running Detect on project directory that exists within a docker image](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Detect-on-project-directory-that-exists-within-a-docker-image)
 * [Running Docker Inspector on Open Container Initiative (OCI) images](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Docker-Inspector-on-Open-Container-Initiative-(OCI)-images)
+* [Scanning (with iScan) a single directory within an image] (https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Scanning-(with-iScan)-a-single-directory-within-an-image)
