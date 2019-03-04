@@ -10,5 +10,5 @@ jobs:
       - run:
           name: Run Detect
           command: |
-              bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.docker.image=alpine:latest --detect.blackduck.signature.scanner.disabled=true --blackduck.blackduck.offline.mode=true --logging.level.com.blackducksoftware.integration=INFO
+              bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.docker.image=alpine:latest --detect.tools.excluded=SIGNATURE_SCAN,POLARIS --blackduck.offline.mode=true
 ```
