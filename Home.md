@@ -8,3 +8,4 @@ Supplemental documentation:
 * [Running Detect on project directory that exists within a docker image](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Detect-on-project-directory-that-exists-within-a-docker-image)
 * [Running Docker Inspector on Open Container Initiative (OCI) images](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Docker-Inspector-on-Open-Container-Initiative-(OCI)-images)
 * [Scanning (with iScan) a specific directory within an image](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Scanning-(with-iScan)-a-specific-directory-within-an-image)
+* [Inspecting images using Detect running inside a container](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Inspecting-images-using-Detect-running-inside-a-container)
