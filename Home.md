@@ -4,8 +4,9 @@ Depending on your situation, Docker Inspector is either a command line utility t
 * If you want to run on any of the myriad of platforms that support container-based services: As long as you have a way to start containers that can share a directory and communicate via HTTP requests, you can probably use Docker Inspector successfully as a toolkit to build an image inspecting solution. The pages below provide simple examples showing how Docker Inspector could be deployed in a variety of environments. They are intended only to illustrate potential approaches, not to provide production-ready code. You should understand the provided scripts and their side effects before you run them.
 
 Deployment examples for different container platforms and scenarios:
-* [Running Hub Docker Inspector in container application platforms such as Kubernetes and OpenShift](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Hub-Docker-Inspector-in-container-application-platforms-such-as-Kubernetes-and-OpenShift)
-* [Running Hub Docker Inspector via Detect in CircleCI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Detect-and-Black-Duck-Docker-Inspector-in-CircleCI)
+* [Running Docker Inspector in container application platforms such as Kubernetes and OpenShift](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Hub-Docker-Inspector-in-container-application-platforms-such-as-Kubernetes-and-OpenShift)
+* [Running Docker Inspector from Detect in CircleCI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Detect-and-Black-Duck-Docker-Inspector-in-CircleCI)
+* [Running Docker Inspector from Detect in Travis CI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Docker-Inspector-from-Detect-in-Travis-CI)
 * [Inspecting images using Detect running inside a container](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Inspecting-images-using-Detect-running-inside-a-container)
 
 Supplemental deployment-related information:
