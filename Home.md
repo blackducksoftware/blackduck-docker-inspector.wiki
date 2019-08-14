@@ -5,7 +5,7 @@ Depending on your situation, Docker Inspector is either a command line utility t
 
 Deployment examples for different container platforms and scenarios:
 * [Running Docker Inspector in container application platforms such as Kubernetes and OpenShift](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Hub-Docker-Inspector-in-container-application-platforms-such-as-Kubernetes-and-OpenShift)
-* [Running Docker Inspector from Detect in CircleCI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Detect-and-Black-Duck-Docker-Inspector-in-CircleCI)
+* [Running Docker Inspector from Detect in CircleCI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Docker-Inspector-from-Detect-in-CircleCI)
 * [Running Docker Inspector from Detect in Travis CI](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Running-Docker-Inspector-from-Detect-in-Travis-CI)
 * [Inspecting images using Detect running inside a container](https://github.com/blackducksoftware/blackduck-docker-inspector/wiki/Inspecting-images-using-Detect-running-inside-a-container)
 
