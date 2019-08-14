@@ -1,4 +1,4 @@
-CircleCI is a CI/CD solution that includes Docker support. To run Black Duck Docker Inspector from CircleCI, use the `machine` executor, and set `imageinspector.service.start=true`. For example, you could use the following config.yml to invoke Black Duck Docker Inspector via detect from CircleCI:
+CircleCI is a CI/CD solution that includes Docker support. To run Black Duck Docker Inspector (called from Detect) from CircleCI, use the `machine` executor. For example, you could use the following config.yml to invoke Black Duck Docker Inspector via detect from CircleCI:
 
 ```
 version: 2
