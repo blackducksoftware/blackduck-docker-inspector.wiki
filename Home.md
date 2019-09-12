@@ -1,3 +1,9 @@
+# Online help (BETA)
+
+Online help (currently in BETA) is available [here](https://blackducksoftware.github.io/blackduck-docker-inspector/blackduck-docker-inspector-8.2.0-help.html)
+
+# Deploying Docker Inspector
+
 Depending on your situation, Docker Inspector is either a command line utility that runs on Linux and relies on Docker, or it's a toolkit you can use to build an image inspecting solution in a variety of environments that support containers.
 
 * If you want to run Docker Inspector on a Linux server or VM that has Docker installed, you can probably use Docker Inspector as a command line utility, and the [main documentation page](https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/622613/Black+Duck+Docker+Inspector) will probably suffice for your needs.
